@@ -263,6 +263,38 @@ export const aiWritingToolsMeta: BlogPostMeta = {
   relatedResources: ['50-ai-prompt-vault-swipe-file'],
 };
 
+export const freeNotionCrmMeta: BlogPostMeta = {
+  slug: 'free-notion-crm-for-freelancers',
+  title: 'How to Build a Free Notion CRM for Freelancers (Step-by-Step)',
+  description:
+    'A practical tutorial for solo freelancers to build a zero-cost client management system in Notion: contacts, sales pipeline, confirmed projects, and follow-ups.',
+  date: '2026-11-15',
+  updatedAt: '2026-11-15',
+  author: 'Vivek',
+  category: 'notion-systems',
+  tags: [
+    'notion-crm',
+    'free-notion-crm',
+    'freelance-crm',
+    'client-management',
+    'notion-pipeline',
+    'freelancer-tools',
+    'notion-systems',
+  ],
+  targetAudience: 'both',
+  problemSolved:
+    'Client inquiries, proposal follow-ups, and active project deliverables get lost across scattered emails, spreadsheets, and sticky notes without a centralized pipeline.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['framework', 'checklist', 'decision-tree', 'comparison-matrix', 'practical-example'],
+  qualityScore: 99,
+  featuredImage: '/images/guides/free-notion-crm-for-freelancers.jpg',
+  readingTime: 12,
+  contentType: 'blog',
+  relatedProducts: ['client-pulse', 'client-kickoff-kit'],
+  relatedResources: ['ai-creator-productivity-kit', 'solopreneur-weekly-review-checklist'],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
   onboardingMeta,
   weeklyPlanningMeta,
@@ -274,6 +306,7 @@ export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
   clientRecoveryMeta,
   freelanceFinancesNotionMeta,
   aiWritingToolsMeta,
+  freeNotionCrmMeta,
 ];
 
 
