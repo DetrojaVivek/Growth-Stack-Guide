@@ -295,6 +295,38 @@ export const freeNotionCrmMeta: BlogPostMeta = {
   relatedResources: ['ai-creator-productivity-kit', 'solopreneur-weekly-review-checklist'],
 };
 
+export const freelanceClientOnboardingChecklistMeta: BlogPostMeta = {
+  slug: 'freelance-client-onboarding-checklist',
+  title: 'Free Freelance Client Onboarding Checklist and Templates',
+  description:
+    'A practical, copyable client onboarding system for freelancers: intake questionnaire, welcome email, asset checklist, access tracker, and kickoff agenda.',
+  date: '2026-11-15',
+  updatedAt: '2026-11-15',
+  author: 'Vivek',
+  category: 'freelancer-systems',
+  tags: [
+    'client-onboarding',
+    'onboarding-checklist',
+    'freelance-contracts',
+    'client-intake',
+    'freelance-ops',
+    'kickoff-meeting',
+    'freelancer-systems',
+  ],
+  targetAudience: 'both',
+  problemSolved:
+    'Starting freelance projects without signed scope, clear approvers, or payment confirmation leads to dropped assets, scope creep, and payment disputes.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['checklist', 'framework', 'decision-tree', 'practical-example'],
+  qualityScore: 99,
+  featuredImage: '/images/guides/freelance-client-onboarding-checklist.jpg',
+  readingTime: 13,
+  contentType: 'blog',
+  relatedProducts: ['client-kickoff-kit', 'client-pulse'],
+  relatedResources: ['ai-creator-productivity-kit', 'solopreneur-weekly-review-checklist'],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
   onboardingMeta,
   weeklyPlanningMeta,
@@ -307,6 +339,7 @@ export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
   freelanceFinancesNotionMeta,
   aiWritingToolsMeta,
   freeNotionCrmMeta,
+  freelanceClientOnboardingChecklistMeta,
 ];
 
 

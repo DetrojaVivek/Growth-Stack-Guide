@@ -14,6 +14,7 @@ import {
   freelanceFinancesNotionMeta,
   aiWritingToolsMeta,
   freeNotionCrmMeta,
+  freelanceClientOnboardingChecklistMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -28,6 +29,7 @@ const ClientRecoveryArticle = dynamic(() => import('@/content/blog/freelance-cli
 const FreelanceFinancesNotionArticle = dynamic(() => import('@/content/blog/track-freelance-income-expenses-notion'), { ssr: true });
 const AiWritingToolsArticle = dynamic(() => import('@/content/blog/best-ai-writing-tools-freelancers-2026'), { ssr: true });
 const FreeNotionCrmArticle = dynamic(() => import('@/content/blog/free-notion-crm-for-freelancers'), { ssr: true });
+const FreelanceClientOnboardingChecklistArticle = dynamic(() => import('@/content/blog/freelance-client-onboarding-checklist'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -46,6 +48,7 @@ export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
   'track-freelance-income-expenses-notion': { Component: FreelanceFinancesNotionArticle, meta: freelanceFinancesNotionMeta },
   'best-ai-writing-tools-freelancers-2026': { Component: AiWritingToolsArticle, meta: aiWritingToolsMeta },
   'free-notion-crm-for-freelancers': { Component: FreeNotionCrmArticle, meta: freeNotionCrmMeta },
+  'freelance-client-onboarding-checklist': { Component: FreelanceClientOnboardingChecklistArticle, meta: freelanceClientOnboardingChecklistMeta },
 };
 
 export function getAllArticles(): BlogPostMeta[] {
