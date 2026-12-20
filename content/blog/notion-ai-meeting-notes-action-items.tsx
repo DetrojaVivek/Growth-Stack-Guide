@@ -44,14 +44,14 @@ export default function NotionAiMeetingNotesArticle() {
           Quick Answer (The 5-Minute Protocol)
         </strong>
         <p className="text-[var(--text-dark)] leading-relaxed">
-          To convert client meeting notes into Notion action items without manual typing: (1) Capture full audio via Fathom ($0 uncapped free plan for individual recording and transcripts) or native Zoom recording; (2) Run the 3-Way Triage Prompt through Claude 3.5 Sonnet or Notion AI to isolate <em>My Deliverables</em>, <em>Client Dependencies</em>, and <em>Scope Alerts</em>; (3) Paste markdown checkboxes into your meeting page and drag them into a linked <code>Tasks Database</code> view; and (4) Dispatch the pre-drafted 100-word recap email within 60 minutes to establish an unshakeable 24-hour decision receipt.
+          To convert client meeting notes into Notion action items without manual typing: (1) Capture full audio via Fathom ($0 uncapped free plan for individual recording and transcripts) or native Zoom recording; (2) Run the 3-Way Triage Prompt through Claude or Notion AI to isolate <em>My Deliverables</em>, <em>Client Dependencies</em>, and <em>Scope Alerts</em>; (3) Paste markdown checkboxes into your meeting page and drag them into a linked <code>Tasks Database</code> view; and (4) Dispatch the pre-drafted 100-word recap email within 60 minutes to establish an unshakeable 24-hour decision receipt.
         </p>
       </div>
 
       <KeyTakeaways
         points={[
           'Passive meeting summaries are useless for solo operators; action items must distinguish between freelancer tasks and client bottlenecks.',
-          'Fathom provides unlimited free recordings and transcripts, but caps advanced AI summaries at 5 calls per month—bypassing this is easy by feeding the free transcript into Claude 3.5 Sonnet for $0.',
+          'Fathom provides unlimited free recordings and transcripts, but caps advanced AI summaries at 5 calls per month—bypassing this is easy by feeding the free transcript into Claude for $0.',
           'Verbal agreements made on video calls cause over 80% of freelance scope creep unless confirmed in writing within 24 hours.',
           'Notion has a native "Turn into → Page in" shortcut and drag-and-drop board mechanics that convert raw markdown checkboxes into database cards in under 10 seconds.',
           'In US all-party consent states, secure client recording permission in advance via an automated booking disclosure or verbal opt-in.',
@@ -162,7 +162,7 @@ export default function NotionAiMeetingNotesArticle() {
             {
               feature: 'Processing Location',
               optionA: 'Direct inside Notion page (/ai)',
-              optionB: 'Fast copy-paste into Claude 3.5 Sonnet / ChatGPT',
+              optionB: 'Fast copy-paste into Claude / ChatGPT',
             },
             {
               feature: 'Custom Prompt Depth',
@@ -182,7 +182,7 @@ export default function NotionAiMeetingNotesArticle() {
             Fathom&apos;s Free Plan gives you <strong>unlimited call recordings and complete transcripts</strong> forever, but it caps its advanced automated AI summaries at 5 calls per month. 
           </p>
           <p className="text-xs sm:text-sm text-[var(--text-dark)] leading-relaxed mt-2">
-            Instead of upgrading to their $19/month tier, simply copy the full, unlimited transcript from Fathom and paste it into our free Claude 3.5 Sonnet prompt below. You get agency-grade action item partitioning on every call without paying a single dollar.
+            Instead of upgrading to their $19/month tier, simply copy the full, unlimited transcript from Fathom and paste it into our free Claude prompt below. You get agency-grade action item partitioning on every call without paying a single dollar.
           </p>
         </Callout>
       </section>
@@ -275,7 +275,7 @@ export default function NotionAiMeetingNotesArticle() {
           },
           {
             title: 'Stage 2: 3-Way Triage Extraction',
-            description: 'Run the Master Triage Prompt in Claude 3.5 Sonnet or native Notion AI to partition tasks by ownership.',
+            description: 'Run the Master Triage Prompt in Claude or native Notion AI to partition tasks by ownership.',
           },
           {
             title: 'Stage 3: 60-Second Task Bridge',
@@ -483,7 +483,7 @@ Transcript / Notes:
             description: 'Available within 60 seconds of hanging up the video call.',
           },
           {
-            text: 'Run the Master 3-Way Triage Prompt in Claude 3.5 Sonnet or Notion AI',
+            text: 'Run the Master 3-Way Triage Prompt in Claude or Notion AI',
             description: 'Separates output into My Deliverables, Client Dependencies, and Scope Alerts.',
           },
           {
@@ -508,7 +508,7 @@ Transcript / Notes:
           {
             question: 'Does Fathom really offer unlimited free recording?',
             answer:
-              'Yes. For solo users, Fathom\'s free tier provides unlimited recording minutes, transcriptions, and cloud storage without forced time limits on 1-on-1 and group calls. While Fathom caps its own AI summaries after 5 calls per month, pairing its free transcript with Claude 3.5 Sonnet gives you unlimited, uncapped summaries for $0.',
+              'Yes. For solo users, Fathom\'s free tier provides unlimited recording minutes, transcriptions, and cloud storage without forced time limits on 1-on-1 and group calls. While Fathom caps its own AI summaries after 5 calls per month, pairing its free transcript with Claude gives you unlimited, uncapped summaries for $0.',
           },
           {
             question: 'What if I already subscribe to Notion Plus with Notion AI?',

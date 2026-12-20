@@ -78,7 +78,7 @@ export const RESOURCES: ResourceItem[] = [
   {
     slug: '50-ai-prompt-vault-swipe-file',
     title: '50 Field-Tested AI Prompts for Creators',
-    tagline: 'Copy-paste prompt chains for Claude 3.5 Sonnet and ChatGPT to write newsletters, hooks, and proposals.',
+    tagline: 'Copy-paste prompt chains for Claude and ChatGPT to write newsletters, hooks, and proposals.',
     badge: 'Prompt Vault',
     coverImage: '/images/guides/50-ai-prompt-vault-claude-chatgpt.jpg',
     description:
@@ -97,7 +97,7 @@ export const RESOURCES: ResourceItem[] = [
     faqs: [
       {
         question: 'Which AI models are these prompts designed for?',
-        answer: 'Every prompt has been field-tested on Claude 3.5 Sonnet, ChatGPT (GPT-4o), and Perplexity Pro.',
+        answer: 'Every prompt has been field-tested on current Claude, ChatGPT, and Perplexity models.',
       },
       {
         question: 'Are these just basic one-liners?',

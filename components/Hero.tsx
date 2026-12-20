@@ -13,20 +13,20 @@ export default function Hero() {
             {/* Trust Pill Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[var(--purple-light)] border border-[var(--purple-glow)] text-[var(--purple-main)] text-[11px] sm:text-xs font-bold tracking-wide uppercase shadow-xs">
               <Sparkles className="w-3.5 h-3.5 text-[var(--purple-main)] flex-shrink-0" />
-              <span>100% Free Public Guides • Battle-Tested Business Systems</span>
+              <span>Free Public Guides • AI Tools, Open Source &amp; Agents</span>
             </div>
 
             {/* Main Headline (H1) - Fluid responsive sizing */}
             <h1 className="font-heading font-extrabold text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-[var(--text-dark)] tracking-tight leading-[1.15] break-words">
-              AI Productivity &amp; Business Systems for{' '}
+              Practical AI Tools, Open Source &amp;{' '}
               <span className="text-[var(--primary-yellow)] underline decoration-[var(--border-color)] decoration-wavy underline-offset-4 sm:underline-offset-8">
-                Freelancers &amp; Solopreneurs
+                Workflows That Work
               </span>
             </h1>
 
             {/* Subheadline */}
             <p className="text-sm sm:text-base lg:text-lg text-[var(--text-muted)] max-w-2xl leading-relaxed">
-              Practical AI workflows, Notion systems, and software decision guides that help one-person businesses manage clients, projects, content, and operations without overhead.
+              Independent reviews of newly launched AI tools, free utilities, GitHub repositories, Claude Code workflows, AI agents, creator automation, and emerging tech demos—written clearly for a global audience.
             </p>
 
             {/* Dual CTA Button Group */}
@@ -35,30 +35,30 @@ export default function Hero() {
                 href="/blog/"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:px-7 sm:py-4 rounded-full bg-[var(--primary-yellow)] hover:bg-[var(--primary-yellow-hover)] text-[var(--text-dark)] font-bold text-sm sm:text-base shadow-[var(--shadow-yellow)] transition-all transform hover:-translate-y-0.5 active:translate-y-0 min-h-[48px] text-center"
               >
-                <span>Explore Free Blueprints</span>
+                <span>Browse Latest Guides</span>
                 <ArrowRight className="w-4 h-4 text-[var(--text-dark)] flex-shrink-0" />
               </Link>
-              <a
-                href="#free-toolkit"
+              <Link
+                href="/topics/"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:px-7 sm:py-4 rounded-full bg-white hover:bg-[#FAF8F2] text-[var(--text-dark)] font-bold text-sm sm:text-base border border-[var(--border-color)] shadow-[var(--shadow-sm)] hover:border-[var(--text-muted)] transition-all min-h-[48px] text-center"
               >
-                <span>Claim Free Toolkit ($0)</span>
-              </a>
+                <span>Explore AI Topic Hubs</span>
+              </Link>
             </div>
 
             {/* Micro-Trust Highlights */}
             <div className="pt-2 sm:pt-4 flex flex-wrap items-center gap-y-2 gap-x-4 sm:gap-x-6 text-xs sm:text-sm font-semibold text-[var(--text-muted)]">
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] flex-shrink-0" />
-                <span>100% Free Public Reading</span>
+                <span>Free &amp; Open-Source First</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] flex-shrink-0" />
-                <span>Battle-Tested on Free Tier</span>
+                <span>Honest Limits Disclosed</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] flex-shrink-0" />
-                <span>Zero Guru Fluff</span>
+                <span>Zero Sponsored Hype</span>
               </div>
             </div>
           </div>
@@ -107,36 +107,36 @@ export default function Hero() {
                 </picture>
               </div>
 
-              {/* Floating Card 1: Notion Life OS (Top-Left) */}
+              {/* Floating Card 1: Open Source AI (Top-Left) */}
               <div className="absolute top-[4%] left-[-2%] sm:left-[-6%] z-20 flex items-center gap-2 px-3 py-2 sm:px-4 sm:py-2.5 rounded-2xl sm:rounded-full bg-white/95 backdrop-blur-md border border-white/90 shadow-[0_12px_28px_rgba(17,21,47,0.08)] animate-hero-float-1 hover:scale-105 transition-transform cursor-default">
-                <span className="text-sm sm:text-base flex-shrink-0">🧠</span>
+                <span className="text-sm sm:text-base flex-shrink-0">🛠️</span>
                 <span className="font-heading font-extrabold text-[11px] sm:text-xs md:text-sm text-[var(--text-dark)] whitespace-nowrap">
-                  Notion Life OS
+                  Open-Source AI
                 </span>
               </div>
 
-              {/* Floating Card 2: +11.5 Hours Saved (Top-Right) */}
+              {/* Floating Card 2: Claude Code (Top-Right) */}
               <div className="absolute top-[6%] right-[-2%] sm:right-[-6%] z-20 px-3 py-2 sm:px-4.5 sm:py-2.5 rounded-2xl bg-white/95 backdrop-blur-md border border-white/90 shadow-[0_12px_28px_rgba(17,21,47,0.08)] text-left animate-hero-float-2 hover:scale-105 transition-transform cursor-default">
                 <span className="font-heading font-extrabold text-xs sm:text-sm text-[#10B981] block leading-tight">
-                  + 11.5 Hours
+                  Claude Code
                 </span>
                 <span className="text-[10px] sm:text-[11px] font-semibold text-[var(--text-muted)] flex items-center gap-1 mt-0.5">
-                  Saved Per Week ⏱️
+                  &amp; Coding Workflows
                 </span>
               </div>
 
-              {/* Floating Card 3: Zero Anxiety Focus (Mid-Left) */}
+              {/* Floating Card 3: AI Agents (Mid-Left) */}
               <div className="absolute top-[42%] left-[-4%] sm:left-[-10%] z-20 flex items-center gap-2 px-3 py-2 sm:px-4 sm:py-2.5 rounded-2xl sm:rounded-full bg-white/95 backdrop-blur-md border border-white/90 shadow-[0_12px_28px_rgba(17,21,47,0.08)] animate-hero-float-3 hover:scale-105 transition-transform cursor-default">
                 <span className="font-heading font-extrabold text-[11px] sm:text-xs md:text-sm text-[var(--text-dark)] whitespace-nowrap">
-                  Zero Anxiety Focus
+                  Useful AI Agents
                 </span>
               </div>
 
-              {/* Floating Card 4: Solopreneur Stack (Mid-Right) */}
+              {/* Floating Card 4: GitHub Picks (Mid-Right) */}
               <div className="absolute top-[48%] right-[-2%] sm:right-[-8%] z-20 flex items-center gap-2 px-3 py-2 sm:px-4 sm:py-2.5 rounded-2xl sm:rounded-full bg-white/95 backdrop-blur-md border border-white/90 shadow-[0_12px_28px_rgba(17,21,47,0.08)] animate-hero-float-4 hover:scale-105 transition-transform cursor-default">
                 <span className="text-sm sm:text-base flex-shrink-0">🚀</span>
                 <span className="font-heading font-extrabold text-[11px] sm:text-xs md:text-sm text-[var(--text-dark)] whitespace-nowrap">
-                  Solopreneur Stack
+                  GitHub Repos
                 </span>
               </div>
 

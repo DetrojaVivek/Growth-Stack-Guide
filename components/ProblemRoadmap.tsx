@@ -1,73 +1,71 @@
 import React from 'react';
 import Link from 'next/link';
 import {
-  Users,
-  AlertCircle,
-  FileText,
-  Layers,
+  Sparkles,
+  GitBranch,
+  Terminal,
+  Workflow,
   ArrowRight,
   Compass,
   CheckCircle2,
-  DollarSign,
-  Zap,
 } from 'lucide-react';
 
 const problems = [
   {
-    tag: 'Client Onboarding',
-    tagBg: '#F3F0FF',
-    tagColor: '#6C4DFF',
-    icon: Users,
-    iconBg: '#F3F0FF',
-    iconColor: '#6C4DFF',
-    title: 'Chaotic Client Hand-Offs & Scope Creep',
-    friction: 'You sign a new client, but requirements scatter across emails, files go missing, and kickoff calls turn into unstructured Q&A.',
-    solution: 'Standardize intake, asset locking, and private client portal access into 4 sequential steps in Notion.',
-    guideTitle: 'The 4-Phase Freelance Client Onboarding Blueprint',
-    guideUrl: '/blog/client-onboarding-system/',
-    badge: 'Cuts 70% of Check-In Emails',
-  },
-  {
-    tag: 'Cashflow Defense',
-    tagBg: '#FEF3C7',
-    tagColor: '#B45309',
-    icon: DollarSign,
-    iconBg: '#FEF3C7',
-    iconColor: '#B45309',
-    title: 'Late Net-30 Payments & Awkward Reminders',
-    friction: 'Invoices sit unpaid for 15, 30, or 45 days. You hesitate to follow up because you don’t want to sound aggressive or damage relationships.',
-    solution: 'Implement an automated invoice aging ledger paired with 3 objective, step-by-step escalation email scripts.',
-    guideTitle: 'Freelance Overdue Invoice Recovery System & Scripts',
-    guideUrl: '/blog/freelance-overdue-invoice-email-scripts/',
-    badge: 'Field-Tested Word-for-Word Scripts',
-  },
-  {
-    tag: 'Pipeline Management',
-    tagBg: '#ECFDF5',
-    tagColor: '#065F46',
-    icon: Layers,
-    iconBg: '#ECFDF5',
-    iconColor: '#065F46',
-    title: 'Ghosted Inquiries & Forgotten Follow-Ups',
-    friction: 'Prospective client leads get lost across email inboxes, Upwork chats, and LinkedIn messages because corporate CRMs feel too bloated.',
-    solution: 'Build a lightweight 5-property Notion pipeline with single-tap capture and dynamic 48-hour urgency badges.',
-    guideTitle: 'Minimalist 5-Property Notion Freelancer CRM',
-    guideUrl: '/blog/notion-freelancer-crm/',
-    badge: 'Runs on Notion Free Tier',
-  },
-  {
-    tag: 'Tool Selection',
-    tagBg: '#EBF5FF',
+    tag: 'Launches & Updates',
+    tagBg: '#EFF6FF',
     tagColor: '#2563EB',
-    icon: Zap,
-    iconBg: '#EBF5FF',
+    icon: Sparkles,
+    iconBg: '#EFF6FF',
     iconColor: '#2563EB',
-    title: 'Overpaying for Bloated SaaS Subscriptions',
-    friction: 'Paying $40 to $80 per month for heavy software with features you will never use, while free-tier setups go completely underutilized.',
-    solution: 'Unvarnished software evaluations showing how to run your business on free-tier Notion and frontier AI models.',
-    guideTitle: 'Notion for Solopreneurs: Honest Operational Review (2026)',
-    guideUrl: '/tools/notion/',
-    badge: 'Verified 2026 Pricing & Real Limits',
+    title: 'Keeping Up With New AI Tools & Feature Updates',
+    friction: 'Dozens of AI launches drop every week, and most threads exaggerate demos while hiding pricing caps and real limitations.',
+    solution: 'Read concise, dated breakdowns covering what actually changed, free-tier limits, and who genuinely benefits.',
+    guideTitle: 'AI Tools & Feature Updates Hub',
+    guideUrl: '/topics/ai-tools-launches/',
+    badge: 'Dated Reviews & Limits Disclosed',
+  },
+  {
+    tag: 'Open Source & GitHub',
+    tagBg: '#EEF2FF',
+    tagColor: '#4F46E5',
+    icon: GitBranch,
+    iconBg: '#EEF2FF',
+    iconColor: '#4F46E5',
+    title: 'Finding Open-Source AI Projects & GitHub Gems',
+    friction: 'Great repositories get buried under hype. It takes hours to verify licenses, setup difficulty, and whether a project is actively maintained.',
+    solution: 'Curated open-source AI tools and GitHub repos with license checks, plain-English use cases, and quickstart notes.',
+    guideTitle: 'Open-Source AI & GitHub Repos Hub',
+    guideUrl: '/topics/open-source-github/',
+    badge: 'License & Setup Clarity',
+  },
+  {
+    tag: 'Agents & Coding',
+    tagBg: '#F0FDFA',
+    tagColor: '#0F766E',
+    icon: Terminal,
+    iconBg: '#F0FDFA',
+    iconColor: '#0F766E',
+    title: 'Shipping Faster With Claude Code & AI Agents',
+    friction: 'Raw AI coding prompts create messy diffs, while unsupervised agents introduce costly mistakes and broken workflows.',
+    solution: 'Practical Claude Code setups, verification loops, and task-scoped AI agents built with clear human review gates.',
+    guideTitle: 'Claude Code & AI Coding Hub',
+    guideUrl: '/topics/ai-coding/',
+    badge: 'Reproducible Dev Workflows',
+  },
+  {
+    tag: 'Free Tools & Automation',
+    tagBg: '#ECFDF5',
+    tagColor: '#059669',
+    icon: Workflow,
+    iconBg: '#ECFDF5',
+    iconColor: '#059669',
+    title: 'Replacing Repetitive Creator & Freelancer Tasks',
+    friction: 'Copying notes, formatting drafts, sorting files, and paying for overlapping SaaS tools wastes hours every week.',
+    solution: 'Zero-cost AI utilities and repeatable automation workflows designed for creators, freelancers, and solo builders globally.',
+    guideTitle: 'Free & Practical AI Tools Hub',
+    guideUrl: '/topics/free-ai-tools/',
+    badge: 'Free-Tier & Global Ready',
   },
 ];
 
@@ -79,17 +77,17 @@ export default function ProblemRoadmap() {
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white border border-[var(--border-color)] text-xs font-bold text-[var(--purple-main)] uppercase tracking-wider shadow-xs">
             <Compass className="w-3.5 h-3.5 text-[var(--purple-main)]" />
-            <span>Start Here &bull; Choose Your Operational Bottleneck</span>
+            <span>Start Here &bull; Pick Your Focus</span>
           </div>
           <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[var(--text-dark)] tracking-tight">
-            Where Is Your Solo Business Leaking Time or Cash?
+            What Are You Exploring or Automating Today?
           </h2>
           <p className="text-xs sm:text-base text-[var(--text-muted)] leading-relaxed max-w-2xl mx-auto">
-            Skip the generic advice. Pick your current operational friction point to access the verified step-by-step guide and free companion setup.
+            Skip noisy announcement threads. Choose a path below to find verified tools, open-source projects, coding workflows, and practical automation guides.
           </p>
         </div>
 
-        {/* 4 Problem Paths Grid */}
+        {/* 4 Entry Paths Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto text-left">
           {problems.map((item) => {
             const IconComp = item.icon;
@@ -125,10 +123,10 @@ export default function ProblemRoadmap() {
                     </p>
                   </div>
 
-                  {/* The Tested Solution */}
+                  {/* The Practical Approach */}
                   <div className="p-3.5 rounded-2xl bg-[var(--bg-main)] border border-[var(--border-color)] space-y-1">
                     <span className="text-[11px] font-bold text-[var(--text-dark)] uppercase tracking-wider block">
-                      The Operational Solution:
+                      What You Will Find:
                     </span>
                     <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                       {item.solution}
@@ -147,7 +145,7 @@ export default function ProblemRoadmap() {
                     href={item.guideUrl}
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--purple-main)] hover:underline flex-shrink-0"
                   >
-                    <span>Read Blueprint</span>
+                    <span>Open Hub</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>

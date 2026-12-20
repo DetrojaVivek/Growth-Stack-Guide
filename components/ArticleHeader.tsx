@@ -1,8 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
 import type { BlogPostMeta } from '@/lib/types';
-import { Clock, Calendar, ShieldCheck, Info } from 'lucide-react';
+import { Clock, Calendar, ShieldCheck, Info, ExternalLink, GitBranch } from 'lucide-react';
 import { getTopicPillarBySlug } from '@/data/topics';
+import VerificationBadge from '@/components/editorial/VerificationBadge';
 
 interface ArticleHeaderProps {
   meta: BlogPostMeta;
@@ -49,6 +50,21 @@ export default function ArticleHeader({ meta }: ArticleHeaderProps) {
         <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#FAF8F2] text-[var(--text-muted)] border border-[var(--border-color)]">
           {meta.intentLevel}
         </span>
+        {meta.pricingStatus && (
+          <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#ECFDF5] text-[#065F46] border border-[#A7F3D0]">
+            {meta.pricingStatus}
+          </span>
+        )}
+        {meta.handsOnStatus && (
+          <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#EFF6FF] text-[#1D4ED8] border border-[#BFDBFE]">
+            {meta.handsOnStatus}
+          </span>
+        )}
+        {meta.license && (
+          <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F3FF] text-[#5B21B6] border border-[#DDD6FE]">
+            License: {meta.license}
+          </span>
+        )}
       </div>
 
       {/* Article H1 Headline */}
@@ -77,12 +93,56 @@ export default function ArticleHeader({ meta }: ArticleHeaderProps) {
             <span className="text-[var(--color-success)]">Updated {meta.updatedAt}</span>
           </>
         )}
+        {meta.verifiedDate && (
+          <>
+            <span>•</span>
+            <span className="text-[var(--purple-main)]">Verified {meta.verifiedDate}</span>
+          </>
+        )}
         <span>•</span>
         <div className="flex items-center gap-1">
           <Clock className="w-3.5 h-3.5 text-[var(--text-light)]" />
           <span>{meta.readingTime} min read</span>
         </div>
       </div>
+
+      {/* Optional Official / GitHub Quick Links */}
+      {(meta.officialUrl || meta.githubUrl) && (
+        <div className="flex flex-wrap items-center gap-3 pt-1">
+          {meta.officialUrl && (
+            <a
+              href={meta.officialUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[var(--primary-yellow)] hover:bg-[var(--primary-yellow-hover)] text-[var(--text-dark)] text-xs font-bold shadow-xs transition-colors"
+            >
+              <span>Visit Official Site</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          )}
+          {meta.githubUrl && (
+            <a
+              href={meta.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white hover:bg-[#FAF8F2] text-[var(--text-dark)] border border-[var(--border-color)] text-xs font-bold shadow-xs transition-colors"
+            >
+              <GitBranch className="w-3.5 h-3.5" />
+              <span>View on GitHub</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          )}
+        </div>
+      )}
+
+      {/* Optional Hands-On Verification Status Box */}
+      {meta.handsOnStatus && (
+        <VerificationBadge
+          status={meta.handsOnStatus}
+          verifiedDate={meta.verifiedDate}
+          detailed
+        />
+      )}
 
       {/* Quick Problem Solved Hook */}
       <div className="p-4 rounded-xl bg-white border border-[var(--border-color)] shadow-xs flex items-start gap-3">

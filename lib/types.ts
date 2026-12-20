@@ -15,6 +15,10 @@ export interface ArticleFrontmatter {
   readingTime?: number;
   difficulty?: 'Beginner' | 'Intermediate' | 'Advanced';
   quickAnswer?: string;
+  verifiedDate?: string;
+  contentFormat?: ContentFormat;
+  pricingStatus?: PricingStatus;
+  handsOnStatus?: HandsOnStatus;
   faqs?: Array<{ question: string; answer: string }>;
 }
 
@@ -134,6 +138,12 @@ export interface Article {
 }
 
 export type TopicPillarSlug =
+  | 'ai-tools-launches'
+  | 'free-ai-tools'
+  | 'open-source-github'
+  | 'ai-agents'
+  | 'ai-coding'
+  | 'ai-automation-future'
   | 'ai-productivity'
   | 'notion-systems'
   | 'freelancer-systems'
@@ -156,16 +166,42 @@ export type ContentIntentLevel =
   | 'implementation'
   | 'decision-making';
 
+export type ContentFormat =
+  | 'guide'
+  | 'launch-review'
+  | 'feature-update'
+  | 'free-tool'
+  | 'open-source'
+  | 'github-repo'
+  | 'agent-workflow'
+  | 'coding-workflow'
+  | 'automation'
+  | 'future-demo';
+
+export type PricingStatus =
+  | 'Free'
+  | 'Open Source'
+  | 'Freemium'
+  | 'Paid'
+  | 'Waitlist';
+
+export type HandsOnStatus =
+  | 'Tested Locally'
+  | 'Production Workflow'
+  | 'Reviewed Docs & Demo'
+  | 'Early Demo Analysis';
+
 export interface BlogPostMeta {
   slug: string;
   title: string;
   description: string;
   date: string;
   updatedAt?: string;
-  author: 'Vivek';
+  verifiedDate?: string;
+  author: 'Vivek' | string;
   category: TopicPillarSlug;
   tags: string[];
-  targetAudience: 'freelancer' | 'solopreneur' | 'both';
+  targetAudience: 'freelancer' | 'solopreneur' | 'both' | 'global' | 'builders';
   problemSolved: string;
   intentLevel: ContentIntentLevel;
   depthLevel: 1 | 2 | 3 | 4 | 5;
@@ -174,6 +210,14 @@ export interface BlogPostMeta {
   featuredImage?: string;
   readingTime: number;
   contentType: 'blog';
+  contentFormat?: ContentFormat;
+  pricingStatus?: PricingStatus;
+  handsOnStatus?: HandsOnStatus;
+  officialUrl?: string;
+  githubUrl?: string;
+  license?: string;
+  limitations?: string[];
+  faqs?: Array<{ question: string; answer: string }>;
   relatedProducts?: string[];
   relatedResources?: string[];
   affiliateLinks?: string[];
@@ -241,8 +285,13 @@ export interface ToolItem {
   categorySlug: string;
   pricingTier: string;
   pricingSummary: string;
+  pricingStatus?: PricingStatus;
   verifiedDate: string;
   affiliateUrl: string;
+  officialUrl?: string;
+  githubUrl?: string;
+  license?: string;
+  handsOnStatus?: HandsOnStatus;
   logoUrl?: string;
   pros: string[];
   limitations: string[];

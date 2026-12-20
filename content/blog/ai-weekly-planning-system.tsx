@@ -69,7 +69,7 @@ export default function AiWeeklyPlanningArticle() {
       <FrameworkBox
         title="The 3-Step AI Planning Sprint"
         badge="Autonomous Prompt Protocol"
-        description="Run this sequence in Claude 3.5 Sonnet or ChatGPT Plus in under 20 minutes."
+        description="Run this sequence in Claude or ChatGPT Plus in under 20 minutes."
         steps={[
           {
             title: 'Prompt 1: Raw Output & Bottleneck Extraction',
@@ -148,7 +148,7 @@ export default function AiWeeklyPlanningArticle() {
           {
             question: 'Can I run this weekly planning sprint with free ChatGPT or Claude?',
             answer:
-              'Yes. The structured prompting format works effectively on free tiers of ChatGPT (GPT-4o mini) and Claude 3.5 Sonnet free tier.',
+              'Yes. The structured prompting format works effectively on the free tiers of ChatGPT and Claude.',
           },
           {
             question: 'What if an unexpected client emergency disrupts my schedule on Tuesday?',

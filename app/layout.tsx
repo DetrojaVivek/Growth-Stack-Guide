@@ -31,13 +31,16 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://growthstackguide.com'),
   alternates: {
     canonical: '/',
+    types: {
+      'application/rss+xml': '/feed.xml',
+    },
   },
   title: {
-    default: 'Growth Stack Guide — AI-Powered Productivity & Digital Systems',
+    default: 'Growth Stack Guide — AI Tools, Open Source, Agents & Workflows',
     template: '%s | Growth Stack Guide',
   },
   description:
-    'Battle-tested AI workflows, modular Notion systems, and practical productivity architectures for creators, freelancers and solopreneurs.',
+    'Global, hype-free coverage of newly launched AI tools, free utilities, open-source AI & GitHub repos, AI agents, Claude Code workflows, automation, and future tech demos.',
   robots: {
     index: true,
     follow: true,
@@ -65,9 +68,9 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: 'Growth Stack Guide — AI-Powered Productivity & Digital Systems',
+    title: 'Growth Stack Guide — AI Tools, Open Source, Agents & Workflows',
     description:
-      'Battle-tested AI workflows, modular Notion systems, and practical productivity architectures for creators, freelancers and solopreneurs.',
+      'Independent reviews of newly launched AI tools, free utilities, open-source GitHub repos, AI agents, Claude Code workflows, and practical automation for global builders.',
     url: 'https://growthstackguide.com',
     siteName: 'Growth Stack Guide',
     locale: 'en_US',
@@ -75,11 +78,35 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Growth Stack Guide - AI-Powered Productivity & Digital Systems',
+    title: 'Growth Stack Guide — AI Tools, Open Source, Agents & Workflows',
     description:
-      'Battle-tested AI workflows, modular Notion systems, and practical productivity architectures for creators, freelancers and solopreneurs.',
+      'Independent reviews of newly launched AI tools, free utilities, open-source GitHub repos, AI agents, Claude Code workflows, and practical automation for global builders.',
   },
 };
+
+const siteStructuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Growth Stack Guide',
+    url: 'https://growthstackguide.com/',
+    logo: 'https://growthstackguide.com/images/brand/logo.png',
+    description:
+      'Independent guide to newly launched AI tools, free utilities, open-source AI projects, GitHub repositories, AI agents, Claude Code workflows, and creator automation.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Growth Stack Guide',
+    url: 'https://growthstackguide.com/',
+    inLanguage: 'en',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: 'https://growthstackguide.com/search/?q={search_term_string}',
+      'query-input': 'required name=search_term_string',
+    },
+  },
+];
 
 export default function RootLayout({
   children,
@@ -94,6 +121,12 @@ export default function RootLayout({
 
         {/* Google Analytics 4 Script */}
         <GoogleAnalytics />
+
+        {/* Sitewide Organization & WebSite Structured Data */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteStructuredData) }}
+        />
 
         {/* Accessible Skip to Content Link */}
         <a

@@ -1,8 +1,18 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Clock, Sparkles, CheckCircle2, Bookmark } from 'lucide-react';
+import { ArrowRight, Clock, CheckCircle2, Bookmark } from 'lucide-react';
+import { getAllArticles } from '@/lib/content';
 
 export default function FeaturedBlueprint() {
+  const allArticles = getAllArticles();
+  const featured = allArticles.find((a) => a.frontmatter.featured) || allArticles[0];
+
+  if (!featured) return null;
+
+  const { frontmatter, slug } = featured;
+  const coverSrc = frontmatter.cover || '/images/guides/freelance-client-onboarding-system-blueprint.jpg';
+  const coverWebp = coverSrc.replace(/\.(png|jpg|jpeg)$/, '.webp');
+
   return (
     <section className="py-12 sm:py-16 bg-white border-y border-[var(--border-color)]">
       <div className="container-custom max-w-7xl mx-auto">
@@ -14,51 +24,51 @@ export default function FeaturedBlueprint() {
               <div className="flex flex-wrap items-center gap-2.5">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--purple-light)] text-[var(--purple-main)] text-xs font-bold uppercase tracking-wider">
                   <Bookmark className="w-3.5 h-3.5" />
-                  <span>Featured Cornerstone Blueprint</span>
+                  <span>Featured Guide</span>
                 </span>
                 <span className="text-xs font-semibold text-[var(--text-muted)] flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5 text-[var(--text-light)]" />
-                  <span>8 min deep dive</span>
+                  <span>{frontmatter.readingTime || 8} min read</span>
                 </span>
               </div>
 
               <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[var(--text-dark)] tracking-tight leading-tight">
-                How Freelancers Can Build a Client Onboarding System That Does Not Depend on Memory
+                {frontmatter.title}
               </h2>
 
               <p className="text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-                When a freelance client signs a contract, relying on memory causes dropped requirements and scope creep. This operating blueprint standardizes intake, asset collection, and portal provisioning into 4 sequential steps in Notion.
+                {frontmatter.description}
               </p>
 
-              {/* Key Takeaways Preview */}
+              {/* Highlights */}
               <div className="space-y-2 pt-1 border-t border-[var(--border-color)]">
                 <div className="flex items-start gap-2 text-xs sm:text-sm text-[var(--text-dark)] font-medium">
                   <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] flex-shrink-0 mt-0.5" />
-                  <span>The 4-Phase Freelance Onboarding Lifecycle (Intake &rarr; Assets &rarr; Portal &rarr; Kickoff)</span>
+                  <span>Category: {frontmatter.category}</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm text-[var(--text-dark)] font-medium">
                   <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] flex-shrink-0 mt-0.5" />
-                  <span>Lock asset collection before scheduling kickoff calls to protect your billable time</span>
+                  <span>Published {frontmatter.date}{frontmatter.updated ? ` • Updated ${frontmatter.updated}` : ''}</span>
                 </div>
                 <div className="flex items-start gap-2 text-xs sm:text-sm text-[var(--text-dark)] font-medium">
                   <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] flex-shrink-0 mt-0.5" />
-                  <span>Duplicable 1-Page Notion Client Portal template walkthrough</span>
+                  <span>100% free public reading with zero paywalls</span>
                 </div>
               </div>
 
               <div className="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <Link
-                  href="/blog/client-onboarding-system/"
+                  href={`/blog/${slug}/`}
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[var(--primary-yellow)] hover:bg-[var(--primary-yellow-hover)] text-[var(--text-dark)] font-bold text-xs sm:text-sm shadow-xs hover:shadow transition-all min-h-[44px]"
                 >
-                  <span>Read Full Blueprint (100% Free)</span>
+                  <span>Read Full Guide (100% Free)</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
-                  href="/topics/freelancer-systems/"
+                  href={`/topics/${frontmatter.categorySlug}/`}
                   className="inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-full bg-white hover:bg-[#FAF8F2] text-[var(--text-dark)] font-semibold text-xs border border-[var(--border-color)] transition-colors min-h-[44px]"
                 >
-                  <span>View Freelancer Pillar Hub &rarr;</span>
+                  <span>Explore Category Hub &rarr;</span>
                 </Link>
               </div>
             </div>
@@ -69,13 +79,10 @@ export default function FeaturedBlueprint() {
                 <div className="aspect-[16/10] overflow-hidden bg-[#F6F3EB]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <picture>
-                    <source
-                      srcSet="/images/guides/freelance-client-onboarding-system-blueprint.webp"
-                      type="image/webp"
-                    />
+                    <source srcSet={coverWebp} type="image/webp" />
                     <img
-                      src="/images/guides/freelance-client-onboarding-system-blueprint.jpg"
-                      alt="The 4-Phase Freelance Client Onboarding Lifecycle Systems Architecture Blueprint"
+                      src={coverSrc}
+                      alt={frontmatter.coverAlt || frontmatter.title}
                       width={360}
                       height={225}
                       loading="lazy"
@@ -83,17 +90,17 @@ export default function FeaturedBlueprint() {
                     />
                   </picture>
                 </div>
-                <div className="p-4 bg-white border-t border-[var(--border-color)] flex items-center justify-between">
-                  <div>
-                    <span className="text-xs font-bold text-[var(--text-dark)] block">
-                      Client Onboarding Command
+                <div className="p-4 bg-white border-t border-[var(--border-color)] flex items-center justify-between gap-2">
+                  <div className="min-w-0">
+                    <span className="text-xs font-bold text-[var(--text-dark)] block truncate">
+                      {frontmatter.category}
                     </span>
                     <span className="text-[11px] text-[var(--text-muted)] block">
-                      Freelancer Systems Blueprint #1
+                      Latest Spotlight
                     </span>
                   </div>
-                  <span className="text-xs font-bold text-[var(--purple-main)] bg-[var(--purple-light)] px-2.5 py-1 rounded-full">
-                    SOP Blueprint
+                  <span className="text-xs font-bold text-[var(--purple-main)] bg-[var(--purple-light)] px-2.5 py-1 rounded-full flex-shrink-0">
+                    {frontmatter.difficulty || 'Guide'}
                   </span>
                 </div>
               </div>

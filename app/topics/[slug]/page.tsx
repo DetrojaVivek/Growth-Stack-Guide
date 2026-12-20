@@ -23,6 +23,12 @@ import {
   ExternalLink,
   Layers,
   Wrench,
+  Sparkles,
+  Gift,
+  GitBranch,
+  Bot,
+  Terminal,
+  Workflow,
 } from 'lucide-react';
 
 interface TopicPageProps {
@@ -32,6 +38,12 @@ interface TopicPageProps {
 }
 
 const iconMap: Record<string, React.ElementType> = {
+  Sparkles,
+  Gift,
+  GitBranch,
+  Bot,
+  Terminal,
+  Workflow,
   Brain,
   Zap,
   PenTool,
@@ -49,6 +61,54 @@ const topicBanners: Record<
     ctaUrl: string;
   }
 > = {
+  'ai-tools-launches': {
+    badge: 'Tools & Feature Updates',
+    title: 'Compare Verified AI Tools Side by Side',
+    description:
+      'Review pricing limits, real pros, and honest trade-offs across the core tools we track and test.',
+    ctaText: 'Browse Tools Directory',
+    ctaUrl: '/tools/',
+  },
+  'free-ai-tools': {
+    badge: 'Zero-Cost Utilities',
+    title: 'Find Genuinely Free Tools Before Paying for SaaS',
+    description:
+      'Browse our full guides archive and tools directory with free-tier caps and practical limitations clearly disclosed.',
+    ctaText: 'Explore Guides Library',
+    ctaUrl: '/blog/',
+  },
+  'open-source-github': {
+    badge: 'Open Source & GitHub',
+    title: 'Discover Open-Source Alternatives & Repositories',
+    description:
+      'Read our editorial standards covering how we evaluate licenses, maintenance activity, setup difficulty, and privacy before recommending any repository.',
+    ctaText: 'Read Testing Policy',
+    ctaUrl: '/editorial-policy/',
+  },
+  'ai-agents': {
+    badge: 'Practical AI Agents',
+    title: 'Explore Our Verified AI Tools & Agent Stack',
+    description:
+      'Compare models, automation platforms, and free-tier options used to run safe, task-scoped agent workflows.',
+    ctaText: 'View Verified Stack',
+    ctaUrl: '/tools/',
+  },
+  'ai-coding': {
+    badge: 'Claude Code & Dev Workflows',
+    title: 'Browse All Guides & Coding Workflows',
+    description:
+      'Step-by-step AI workflows, prompt patterns, and tool comparisons built with verification and clean engineering habits.',
+    ctaText: 'Browse All Guides',
+    ctaUrl: '/blog/',
+  },
+  'ai-automation-future': {
+    badge: 'Automation & Future Tech',
+    title: 'See How We Separate Real Tools From Early Demos',
+    description:
+      'Every future-tech demo is tagged with its verification level and linked directly to primary sources or research papers.',
+    ctaText: 'Read Editorial Policy',
+    ctaUrl: '/editorial-policy/',
+  },
   'ai-productivity': {
     badge: 'Free Prompt Vault & Swipe File',
     title: 'Get the 50 Field-Tested AI Prompts for Creators & Solopreneurs',
@@ -168,7 +228,7 @@ export default function TopicHubPage({ params }: TopicPageProps) {
                   {pillar.badge}
                 </span>
                 <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#FAF8F2] text-[var(--text-muted)] border border-[var(--border-color)]">
-                  {pillar.blueprintCount}
+                  {articles.length} {articles.length === 1 ? 'Published Guide' : 'Published Guides'}
                 </span>
               </div>
 
@@ -301,8 +361,27 @@ export default function TopicHubPage({ params }: TopicPageProps) {
               ))}
             </div>
           ) : (
-            <div className="p-8 rounded-2xl bg-white border border-[var(--border-color)] text-center text-sm text-[var(--text-muted)]">
-              More detailed blueprints are actively being added to this category.
+            <div className="p-8 rounded-2xl bg-white border border-[var(--border-color)] text-center space-y-3">
+              <p className="text-sm font-semibold text-[var(--text-dark)]">
+                New guides for {pillar.title} are being prepared.
+              </p>
+              <p className="text-xs text-[var(--text-muted)] max-w-lg mx-auto">
+                In the meantime, browse our complete guides library or compare verified AI tools in the directory.
+              </p>
+              <div className="flex items-center justify-center gap-3 pt-1">
+                <Link
+                  href="/blog/"
+                  className="text-xs font-bold px-4 py-2 rounded-full bg-[var(--primary-yellow)] text-[var(--text-dark)] hover:bg-[var(--primary-yellow-hover)] transition-colors"
+                >
+                  Browse All Guides
+                </Link>
+                <Link
+                  href="/tools/"
+                  className="text-xs font-bold px-4 py-2 rounded-full bg-[#FAF8F2] border border-[var(--border-color)] text-[var(--text-dark)] hover:bg-[#F3EFE6] transition-colors"
+                >
+                  Explore Tools Directory
+                </Link>
+              </div>
             </div>
           )}
         </section>

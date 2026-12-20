@@ -17,7 +17,13 @@ import {
   BookOpen,
   Sparkles,
   Layers,
+  Gift,
+  GitBranch,
+  Bot,
+  Terminal,
+  Workflow,
 } from 'lucide-react';
+import { getCoreTopicPillars } from '@/data/topics';
 
 interface NavItem {
   label: string;
@@ -26,54 +32,34 @@ interface NavItem {
 
 const mainNavItems: NavItem[] = [
   { label: 'Home', href: '/' },
+  { label: 'Tools', href: '/tools/' },
+  { label: 'Guides', href: '/blog/' },
   { label: 'Resources', href: '/resources/' },
   { label: 'Products', href: '/products/' },
-  { label: 'Tools', href: '/tools/' },
-  { label: 'Master Guides', href: '/blog/' },
 ];
 
-const knowledgePillars = [
-  {
-    title: 'AI Productivity Systems',
-    description: 'Prompt chains, workflow automations & planning SOPs',
-    href: '/topics/ai-productivity/',
-    icon: Zap,
-    color: '#3B9EFF',
-    bg: '#EBF5FF',
-  },
-  {
-    title: 'Notion Business Systems',
-    description: 'Second Brain databases, task engines & minimal templates',
-    href: '/topics/notion-systems/',
-    icon: Brain,
-    color: '#6C4DFF',
-    bg: '#F3F0FF',
-  },
-  {
-    title: 'Freelancer Business Systems',
-    description: 'Client onboarding portals, proposal SOPs & invoice ledgers',
-    href: '/topics/freelancer-systems/',
-    icon: Briefcase,
-    color: '#4F46E5',
-    bg: '#EEF2FF',
-  },
-  {
-    title: 'Solopreneur Operations OS',
-    description: 'Lean business operating systems & Sunday weekly review rituals',
-    href: '/topics/solopreneur-operations/',
-    icon: Target,
-    color: '#D97706',
-    bg: '#FEF3C7',
-  },
-  {
-    title: 'AI & Software Decision Guides',
-    description: 'Hands-on software comparisons, decision trees & tool reviews',
-    href: '/topics/software-guides/',
-    icon: Layers,
-    color: '#10B981',
-    bg: '#EBFBEE',
-  },
-];
+const pillarIconMap: Record<string, React.ElementType> = {
+  Sparkles,
+  Gift,
+  GitBranch,
+  Bot,
+  Terminal,
+  Workflow,
+  Zap,
+  Brain,
+  Briefcase,
+  Target,
+  PenTool: Layers,
+};
+
+const knowledgePillars = getCoreTopicPillars().map((pillar) => ({
+  title: pillar.title,
+  description: pillar.description,
+  href: `/topics/${pillar.slug}/`,
+  icon: pillarIconMap[pillar.iconName] || Layers,
+  color: pillar.accentColor,
+  bg: pillar.accentBg,
+}));
 
 export default function Header() {
   const pathname = usePathname();
@@ -169,7 +155,7 @@ export default function Header() {
               Growth Stack Guide
             </span>
             <span className="hidden sm:block text-[9px] sm:text-[10px] font-bold text-[var(--text-muted)] tracking-wider uppercase mt-0.5 truncate">
-              AI Productivity &amp; Systems
+              AI Tools, Open Source &amp; Workflows
             </span>
           </div>
         </Link>
@@ -209,7 +195,7 @@ export default function Header() {
               aria-expanded={isDropdownOpen}
               aria-haspopup="true"
             >
-              <span>Knowledge Pillars</span>
+              <span>Topics</span>
               <ChevronDown
                 className={`w-4 h-4 transition-transform duration-200 ${
                   isDropdownOpen ? 'rotate-180 text-[var(--purple-main)]' : ''
@@ -222,10 +208,10 @@ export default function Header() {
               <div className="absolute right-0 mt-2 w-80 xl:w-96 max-h-[calc(100vh-5.5rem)] sm:max-h-[calc(100dvh-5.5rem)] rounded-2xl bg-white border border-[var(--border-color)] shadow-[var(--shadow-lg)] p-2 sm:p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150 flex flex-col">
                 <div className="px-3 py-1.5 border-b border-[var(--border-color)] mb-1 flex items-center justify-between flex-shrink-0">
                   <span className="text-[11px] font-bold text-[var(--text-muted)] uppercase tracking-wider">
-                    Core Systems &amp; Workflows
+                    Core AI &amp; Tech Pillars
                   </span>
                   <span className="text-[11px] font-bold text-[var(--purple-main)] bg-[var(--purple-light)] px-2 py-0.5 rounded-full">
-                    5 Pillars
+                    {knowledgePillars.length} Pillars
                   </span>
                 </div>
 
@@ -260,6 +246,15 @@ export default function Header() {
                     );
                   })}
                 </div>
+
+                <Link
+                  href="/topics/"
+                  onClick={() => setIsDropdownOpen(false)}
+                  className="mt-1.5 pt-2 pb-1 px-3 border-t border-[var(--border-color)] text-[11px] font-bold text-[var(--purple-main)] hover:text-[var(--purple-hover)] flex items-center justify-between"
+                >
+                  <span>View All Topic Hubs (incl. Notion &amp; Systems)</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
               </div>
             )}
           </div>
@@ -276,11 +271,11 @@ export default function Header() {
           </Link>
 
           <Link
-            href="/resources/ai-creator-productivity-kit/"
+            href="/tools/"
             className="inline-flex items-center gap-1.5 xl:gap-2 px-3.5 xl:px-5 py-2 xl:py-2.5 rounded-full bg-[var(--primary-yellow)] hover:bg-[var(--primary-yellow-hover)] text-[var(--text-dark)] font-bold text-xs tracking-wide shadow-xs hover:shadow transition-all transform hover:-translate-y-0.5 whitespace-nowrap"
           >
             <Sparkles className="w-3.5 h-3.5 text-[var(--text-dark)]" />
-            <span>Free Follow-Up Tracker</span>
+            <span>Explore AI Tools</span>
           </Link>
         </div>
 
@@ -392,15 +387,15 @@ export default function Header() {
           {/* Bottom Drawer CTA */}
           <div className="pt-6 pb-2 border-t border-[var(--border-color)] mt-6">
             <Link
-              href="/resources/ai-creator-productivity-kit/"
+              href="/tools/"
               onClick={() => setIsMobileMenuOpen(false)}
               className="flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-xl bg-[var(--primary-yellow)] hover:bg-[var(--primary-yellow-hover)] text-[var(--text-dark)] font-bold text-sm shadow-md transition-colors min-h-[48px]"
             >
               <Sparkles className="w-4 h-4" />
-              <span>Get Free Follow-Up Tracker ↓</span>
+              <span>Explore AI Tools Directory</span>
             </Link>
             <p className="text-center text-[11px] text-[var(--text-muted)] mt-2">
-              Instant 1-Click Notion Duplication • Full Access
+              Free, Open-Source &amp; Practical AI Workflows
             </p>
           </div>
         </div>

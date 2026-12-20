@@ -5,7 +5,7 @@ import BlogCard from '@/components/BlogCard';
 import { ArrowRight, BookOpen } from 'lucide-react';
 
 export default function LatestGuidesFeed() {
-  const articles = getAllArticles().map((a) => a.frontmatter).slice(0, 3);
+  const articles = getAllArticles().map((a) => a.frontmatter).slice(0, 6);
 
   return (
     <section className="py-12 sm:py-16 lg:py-20 bg-[var(--bg-main)]">
@@ -19,10 +19,10 @@ export default function LatestGuidesFeed() {
               <span>Editorial Blueprints</span>
             </div>
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[var(--text-dark)] tracking-tight">
-              Latest Operational Blueprints
+              Latest Guides &amp; Tool Breakdowns
             </h2>
             <p className="text-xs sm:text-sm md:text-base text-[var(--text-muted)] leading-relaxed">
-              Step-by-step implementation guides to organize your freelance business, automate content creation, and master Notion.
+              Independent reviews, open-source spotlights, automation workflows, and practical productivity systems—all free to read.
             </p>
           </div>
 

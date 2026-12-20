@@ -14,13 +14,13 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Curated Software & AI Tool Directory',
+  title: 'Curated AI, Open-Source & Software Tool Directory',
   description:
-    'Field-tested software recommendations for solo operators. Honest reviews of Notion, Claude, ChatGPT, Make.com, Kit, and Canva with verified pricing and zero sponsored fluff.',
+    'Independent, hype-free evaluations of AI tools, assistants, automation platforms, and workspaces—with verified pricing, real free-tier details, and honest limitations.',
   openGraph: {
-    title: 'Curated Software & AI Tool Directory | Growth Stack Guide',
+    title: 'Curated AI & Software Tool Directory | Growth Stack Guide',
     description:
-      'We test every tool in real production workflows. Transparent reviews, verified pricing timestamps, and genuine limitations.',
+      'Transparent reviews, verified pricing timestamps, free-tier notes, and honest limitations for global builders.',
   },
 };
 
@@ -44,15 +44,15 @@ export default function ToolsDirectoryPage() {
         <header className="space-y-4 text-left border-b border-[var(--border-color)] pb-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[var(--purple-light)] text-[var(--purple-main)] text-xs font-bold uppercase tracking-wider">
             <Wrench className="w-4 h-4" />
-            <span>The Solo Operator Tech Stack</span>
+            <span>Verified AI &amp; Software Stack</span>
           </div>
 
           <h1 className="font-heading font-extrabold text-2xl sm:text-4xl lg:text-5xl text-[var(--text-dark)] tracking-tight leading-tight">
-            Curated Software &amp; AI Tools We Actually Use.
+            Curated AI &amp; Software Tools Worth Using.
           </h1>
 
           <p className="text-sm sm:text-base lg:text-lg text-[var(--text-muted)] leading-relaxed max-w-3xl">
-            We don&apos;t review 500 random tools to collect affiliate clicks. These are the 6 foundational software systems that power our own daily publishing, client management, and automation pipelines.
+            We don&apos;t list hundreds of random tools just to chase affiliate clicks. Here are {tools.length} verified platforms we track for practical value, free-tier strength, and clear limitations—with open-source and new AI picks expanding next.
           </p>
 
           {/* FTC Disclosure Notice */}

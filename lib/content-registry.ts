@@ -15,6 +15,7 @@ import {
   aiWritingToolsMeta,
   freeNotionCrmMeta,
   freelanceClientOnboardingChecklistMeta,
+  claudeMemGuideMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -30,6 +31,7 @@ const FreelanceFinancesNotionArticle = dynamic(() => import('@/content/blog/trac
 const AiWritingToolsArticle = dynamic(() => import('@/content/blog/best-ai-writing-tools-freelancers-2026'), { ssr: true });
 const FreeNotionCrmArticle = dynamic(() => import('@/content/blog/free-notion-crm-for-freelancers'), { ssr: true });
 const FreelanceClientOnboardingChecklistArticle = dynamic(() => import('@/content/blog/freelance-client-onboarding-checklist'), { ssr: true });
+const ClaudeMemGuideArticle = dynamic(() => import('@/content/blog/claude-mem-github-persistent-memory-guide'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -37,6 +39,7 @@ export interface RegisteredArticle {
 }
 
 export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
+  'claude-mem-github-persistent-memory-guide': { Component: ClaudeMemGuideArticle, meta: claudeMemGuideMeta },
   'client-onboarding-system': { Component: ClientOnboardingArticle, meta: onboardingMeta },
   'ai-weekly-planning-system': { Component: AiWeeklyPlanningArticle, meta: weeklyPlanningMeta },
   'notion-freelancer-crm': { Component: NotionFreelancerCrmArticle, meta: crmMeta },

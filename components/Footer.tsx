@@ -1,8 +1,10 @@
 import React from 'react';
 import Link from 'next/link';
+import { getCoreTopicPillars } from '@/data/topics';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const corePillars = getCoreTopicPillars();
 
   return (
     <footer className="w-full bg-[var(--bg-navy)] text-white border-t border-[var(--border-dark)] mt-auto">
@@ -32,7 +34,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
-              Practical Notion, AI, and productivity systems for creators, freelancers and solopreneurs. Built to help you organize work, plan content, and automate workflows without guru hype.
+              Independent coverage of newly launched AI tools, free utilities, open-source AI &amp; GitHub repos, AI agents, Claude Code workflows, and practical automation—built for global builders without hype.
             </p>
 
             {/* Social Links */}
@@ -78,37 +80,19 @@ export default function Footer() {
           {/* Column 2: Core Knowledge Pillars (Span 3 cols) */}
           <div className="lg:col-span-3 space-y-4">
             <h3 className="font-heading font-bold text-sm text-white uppercase tracking-wider">
-              Core Systems
+              AI &amp; Tech Topics
             </h3>
             <ul className="space-y-2.5 text-sm text-slate-400">
+              {corePillars.map((pillar) => (
+                <li key={pillar.slug}>
+                  <Link href={`/topics/${pillar.slug}/`} className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
+                    {pillar.title}
+                  </Link>
+                </li>
+              ))}
               <li>
-                <Link href="/topics/ai-productivity/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
-                  ⚡ AI Productivity Systems
-                </Link>
-              </li>
-              <li>
-                <Link href="/topics/notion-systems/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
-                  🧠 Notion Business Systems
-                </Link>
-              </li>
-              <li>
-                <Link href="/topics/freelancer-systems/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
-                  💼 Freelancer Business Systems
-                </Link>
-              </li>
-              <li>
-                <Link href="/topics/solopreneur-operations/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
-                  🎯 Solopreneur Operations OS
-                </Link>
-              </li>
-              <li>
-                <Link href="/topics/software-guides/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
-                  ⚖️ AI &amp; Software Decision Guides
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1 font-semibold text-slate-300">
-                  📚 Browse All Free Master Guides →
+                <Link href="/topics/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1 font-semibold text-slate-300">
+                  All Topic Hubs &amp; Archive &rarr;
                 </Link>
               </li>
             </ul>
@@ -183,6 +167,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/feed.xml" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
+                  RSS Feed
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact/" className="hover:text-[var(--primary-yellow)] transition-colors inline-block py-1">
                   Contact Us
                 </Link>
@@ -197,7 +186,7 @@ export default function Footer() {
       <div className="border-t border-white/10 bg-black/40">
         <div className="container-custom max-w-7xl mx-auto py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-300">
           <p className="text-slate-300">
-            &copy; {currentYear} Growth Stack Guide. All rights reserved. Built for solopreneurs, creators &amp; freelancers.
+            &copy; {currentYear} Growth Stack Guide. All rights reserved. Practical AI tools, open source &amp; automation for global builders.
           </p>
           <p className="max-w-xl text-center md:text-right text-xs text-slate-300 leading-relaxed">
             <span className="font-semibold text-white">FTC Disclosure:</span> Some links on Growth Stack Guide are affiliate links. If you purchase through them, we may earn a small commission at zero extra cost to you. We only recommend field-tested tools and templates we genuinely use and verify.

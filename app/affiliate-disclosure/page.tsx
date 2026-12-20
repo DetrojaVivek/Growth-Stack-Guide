@@ -160,7 +160,7 @@ export default function AffiliateDisclosurePage() {
           </p>
           <ul className="space-y-2 text-sm text-[var(--text-muted)] pl-4 list-disc">
             <li><strong>SaaS &amp; Productivity Platforms:</strong> Notion, Claude (Anthropic), OpenAI, Make.com, Kit (ConvertKit), and related automation tools.</li>
-            <li><strong>Digital Product Platforms:</strong> Gumroad, LemonSqueezy, Payhip, and WarriorPlus digital marketplaces.</li>
+            <li><strong>Digital Product Platforms:</strong> Gumroad, LemonSqueezy, and Payhip digital marketplaces.</li>
             <li><strong>Hosting &amp; Domain Infrastructure:</strong> Selected cloud infrastructure and domain registry partners.</li>
           </ul>
         </section>

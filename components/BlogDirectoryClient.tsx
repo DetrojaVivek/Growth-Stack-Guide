@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ArticleFrontmatter } from '@/lib/types';
+import { getCoreTopicPillars, getLegacyTopicPillars } from '@/data/topics';
 import BlogCard from '@/components/BlogCard';
 import { Search, Sparkles } from 'lucide-react';
 
@@ -10,35 +11,99 @@ interface BlogDirectoryClientProps {
   articles: ArticleFrontmatter[];
 }
 
+const allPillars = [...getCoreTopicPillars(), ...getLegacyTopicPillars()];
+
 const categories = [
-  { label: 'All Blueprints', slug: 'all' },
-  { label: 'AI Productivity', slug: 'ai-productivity' },
-  { label: 'Notion Systems', slug: 'notion-systems' },
-  { label: 'Freelancer Systems', slug: 'freelancer-systems' },
-  { label: 'Solopreneur OS', slug: 'solopreneur-operations' },
-  { label: 'Software Decision Guides', slug: 'software-guides' },
+  { label: 'All Guides', slug: 'all' },
+  ...allPillars.map((pillar) => ({
+    label: pillar.categoryName,
+    slug: pillar.slug,
+  })),
+];
+
+const formatFilters = [
+  { label: 'All Types', value: 'all' },
+  { label: 'Free', value: 'free' },
+  { label: 'Open Source', value: 'open-source' },
+  { label: 'GitHub', value: 'github-repo' },
+  { label: 'New Launch', value: 'launch-review' },
 ];
 
 export default function BlogDirectoryClient({ articles }: BlogDirectoryClientProps) {
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [selectedFormat, setSelectedFormat] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
 
   const filteredArticles = articles.filter((article) => {
     const matchesCategory =
       selectedCategory === 'all' || article.categorySlug === selectedCategory;
+
+    const matchesFormat =
+      selectedFormat === 'all' ||
+      (selectedFormat === 'free' &&
+        (article.pricingStatus === 'Free' ||
+          article.tags.some((t) => t.toLowerCase().includes('free')))) ||
+      (selectedFormat === 'open-source' &&
+        (article.pricingStatus === 'Open Source' ||
+          article.contentFormat === 'open-source' ||
+          article.tags.some((t) => t.toLowerCase().includes('open-source')))) ||
+      (selectedFormat === 'github-repo' &&
+        (article.contentFormat === 'github-repo' ||
+          article.tags.some((t) => t.toLowerCase().includes('github')))) ||
+      (selectedFormat === 'launch-review' &&
+        (article.contentFormat === 'launch-review' ||
+          article.contentFormat === 'feature-update'));
+
+    const q = searchQuery.trim().toLowerCase();
     const matchesSearch =
-      searchQuery.trim() === '' ||
-      article.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      article.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      article.tags.some((tag) => tag.toLowerCase().includes(searchQuery.toLowerCase()));
-    return matchesCategory && matchesSearch;
+      q === '' ||
+      article.title.toLowerCase().includes(q) ||
+      article.description.toLowerCase().includes(q) ||
+      article.category.toLowerCase().includes(q) ||
+      article.tags.some((tag) => tag.toLowerCase().includes(q));
+
+    return matchesCategory && matchesFormat && matchesSearch;
   });
 
   return (
-    <div className="space-y-8 text-left">
+    <div className="space-y-6 text-left">
       {/* Search & Filter Controls */}
-      <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 border-b border-[var(--border-color)] pb-6">
-        
+      <div className="space-y-4 border-b border-[var(--border-color)] pb-6">
+        <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+          {/* Quick Type Filter Chips */}
+          <div className="flex items-center gap-2 flex-wrap">
+            {formatFilters.map((chip) => {
+              const isActive = selectedFormat === chip.value;
+              return (
+                <button
+                  key={chip.value}
+                  type="button"
+                  onClick={() => setSelectedFormat(chip.value)}
+                  className={`px-3 py-1 rounded-full text-[11px] font-bold transition-all ${
+                    isActive
+                      ? 'bg-[var(--purple-main)] text-white shadow-xs'
+                      : 'bg-white text-[var(--text-muted)] hover:text-[var(--text-dark)] border border-[var(--border-color)]'
+                  }`}
+                >
+                  {chip.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Quick Search Input */}
+          <div className="relative min-w-[240px] md:min-w-[280px]">
+            <input
+              type="text"
+              placeholder="Search AI tools, GitHub, Claude Code..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full px-3.5 py-2 pl-9 rounded-xl bg-white border border-[var(--border-color)] text-xs text-[var(--text-dark)] placeholder-[var(--text-light)] focus:outline-none focus:border-[var(--purple-main)] focus:ring-1 focus:ring-[var(--purple-main)] transition-colors shadow-xs"
+            />
+            <Search className="absolute left-3 top-2.5 w-3.5 h-3.5 text-[var(--text-light)]" />
+          </div>
+        </div>
+
         {/* Category Pill Tabs */}
         <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
           {categories.map((cat) => {
@@ -59,18 +124,6 @@ export default function BlogDirectoryClient({ articles }: BlogDirectoryClientPro
             );
           })}
         </div>
-
-        {/* Quick Search Input */}
-        <div className="relative min-w-[240px] md:min-w-[280px]">
-          <input
-            type="text"
-            placeholder="Search guides by keyword..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full px-3.5 py-2 pl-9 rounded-xl bg-white border border-[var(--border-color)] text-xs text-[var(--text-dark)] placeholder-[var(--text-light)] focus:outline-none focus:border-[var(--purple-main)] focus:ring-1 focus:ring-[var(--purple-main)] transition-colors shadow-xs"
-          />
-          <Search className="absolute left-3 top-2.5 w-3.5 h-3.5 text-[var(--text-light)]" />
-        </div>
       </div>
 
       {/* Articles Feed Grid */}
@@ -83,12 +136,13 @@ export default function BlogDirectoryClient({ articles }: BlogDirectoryClientPro
       ) : (
         <div className="p-10 rounded-2xl bg-white border border-[var(--border-color)] text-center space-y-3">
           <p className="text-sm font-semibold text-[var(--text-dark)]">
-            No guides match your selected filter or query.
+            No guides match your selected filter or query yet.
           </p>
           <button
             type="button"
             onClick={() => {
               setSelectedCategory('all');
+              setSelectedFormat('all');
               setSearchQuery('');
             }}
             className="text-xs font-bold text-[var(--purple-main)] underline hover:text-[var(--purple-hover)]"
@@ -98,25 +152,25 @@ export default function BlogDirectoryClient({ articles }: BlogDirectoryClientPro
         </div>
       )}
 
-      {/* Freebie Banner Callout */}
+      {/* Tools Directory Callout */}
       <div className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-navy)] text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm mt-12">
         <div className="space-y-1.5 max-w-xl">
           <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--primary-yellow)] uppercase tracking-wider">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Pre-Built Notion Pipeline</span>
+            <span>Curated Tools &amp; Stack</span>
           </div>
           <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white">
-            Download the Freelancer Follow-Up Tracker
+            Explore Our Verified AI &amp; Software Directory
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            1-Tap inbound lead capture dock, Formula 2.0 dynamic urgency radar, and 3 battle-tested follow-up swipe scripts.
+            Compare pricing tiers, free limits, real strengths, and honest drawbacks without sponsored placements or hype.
           </p>
         </div>
         <Link
-          href="/resources/ai-creator-productivity-kit/"
+          href="/tools/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[var(--primary-yellow)] hover:bg-[var(--primary-yellow-hover)] text-[var(--text-dark)] font-bold text-xs sm:text-sm shadow-md transition-colors flex-shrink-0"
         >
-          <span>Claim Free Follow-Up Tracker</span>
+          <span>Browse Tools Directory</span>
         </Link>
       </div>
 

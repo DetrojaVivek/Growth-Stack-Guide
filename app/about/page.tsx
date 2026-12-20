@@ -144,7 +144,7 @@ export default function AboutPage() {
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-[var(--text-muted)]">
-                Digital Systems Architect &bull; Productivity Researcher &bull; Operating for Tier-1 US Markets
+                Digital Systems Architect &bull; AI &amp; Open-Source Researcher &bull; Global Audience Focus
               </p>
             </div>
           </div>

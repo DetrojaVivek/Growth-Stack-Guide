@@ -45,7 +45,7 @@ export default function EditorialPolicyPage() {
             Our readers rely on Growth Stack Guide to build real business systems. This document outlines our rigorous testing methodologies, how we evaluate software tools, our transparent AI disclosure, and our fact-checking procedures.
           </p>
           <div className="flex items-center gap-4 text-xs text-[var(--text-light)] pt-1">
-            <span>Last Updated: October 2026</span>
+            <span>Last Updated: December 2026</span>
             <span>•</span>
             <span>Applies to: growthstackguide.com</span>
           </div>
@@ -146,9 +146,11 @@ export default function EditorialPolicyPage() {
               Growth Stack Guide embraces generative AI as a powerful operational leverage tool for solo creators. In the spirit of total transparency, here is exactly how AI is — and is not — used in our publication:
             </p>
             <ul className="space-y-2 pl-4 list-disc text-[var(--text-dark)]">
-              <li><strong>How AI is Used:</strong> We use Large Language Models (such as Claude 3.5 Sonnet and GPT-4o) for structural research assistance, code snippet formatting, grammatical proofreading, and brainstorming alternative headline angles.</li>
-              <li><strong>What Humans Do:</strong> Every single editorial blueprint, Notion template, database relation, and review verdict is conceived, architected, and hands-on tested by human editors led by Vivek.</li>
-              <li><strong>Strict Prohibition on AI Slop:</strong> We strictly prohibit unedited, automated AI content farming. We never publish generic prompt regurgitations or AI-generated articles that haven&apos;t been empirically validated.</li>
+              <li><strong>How AI is Used:</strong> We use modern Large Language Models (such as Claude and ChatGPT) for structural research assistance, code snippet formatting, grammatical proofreading, and brainstorming alternative headline angles.</li>
+              <li><strong>Hands-On vs. First-Look Labels:</strong> We clearly distinguish between tools and GitHub repositories we have <em>Tested Locally</em> or run in a <em>Production Workflow</em> versus <em>Reviewed Docs &amp; Demo</em> or <em>Early Demo Analysis</em> posts covering newly announced features and future tech demonstrations.</li>
+              <li><strong>Open-Source &amp; Free-First Standards:</strong> When evaluating AI tools, agents, or repositories, we check license terms, maintenance activity, setup requirements, and potential security caveats before recommending anything. Free and open-source alternatives are always presented alongside paid tools.</li>
+              <li><strong>What Humans Do:</strong> Every editorial blueprint, template, workflow, and review verdict is conceived, verified, and signed off by human editors led by Vivek.</li>
+              <li><strong>Strict Prohibition on AI Slop:</strong> We strictly prohibit unedited, automated AI content farming. We never publish generic prompt regurgitations or articles that haven&apos;t been empirically checked against official sources.</li>
             </ul>
           </div>
         </section>

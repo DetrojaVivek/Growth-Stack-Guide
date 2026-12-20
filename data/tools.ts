@@ -41,8 +41,8 @@ export const TOOLS: ToolItem[] = [
   },
   {
     slug: 'claude',
-    name: 'Claude 3.5 Sonnet',
-    tagline: 'The most capable frontier AI model for long-form editorial writing, coding, and nuanced nuance.',
+    name: 'Claude (Anthropic)',
+    tagline: 'Frontier AI assistant known for long-form editorial writing, coding workflows, and nuanced reasoning.',
     category: 'Generative AI & Writing',
     categorySlug: 'software-guides',
     pricingTier: 'Freemium (Free Tier + $20/mo Pro)',
@@ -64,8 +64,8 @@ export const TOOLS: ToolItem[] = [
     rating: 4.95,
     faqs: [
       {
-        question: 'Is Claude 3.5 Sonnet better than ChatGPT for writing?',
-        answer: 'In our testing across 100+ articles, Claude 3.5 Sonnet consistently produces more natural vocabulary, smoother sentence rhythm, and significantly fewer generic AI clichés than GPT-4o.',
+        question: 'Is Claude better than ChatGPT for writing?',
+        answer: 'In our editorial testing across 100+ articles, Claude consistently produces more natural vocabulary, smoother sentence rhythm, and fewer generic AI clichés than default ChatGPT outputs.',
       },
     ],
   },
@@ -76,7 +76,7 @@ export const TOOLS: ToolItem[] = [
     category: 'Generative AI & Research',
     categorySlug: 'software-guides',
     pricingTier: 'Freemium (Free Tier + $20/mo Plus)',
-    pricingSummary: 'Free tier with GPT-4o access; Plus plan at $20/month includes advanced voice mode and priority reasoning.',
+    pricingSummary: 'Free tier with flagship model limits; Plus plan at $20/month includes expanded reasoning models, deep research, and voice mode.',
     verifiedDate: 'October 2026',
     affiliateUrl: 'https://chatgpt.com',
     pros: [

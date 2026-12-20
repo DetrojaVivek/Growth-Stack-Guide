@@ -6,13 +6,13 @@ import BlogDirectoryClient from '@/components/BlogDirectoryClient';
 import { BookOpen } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Master Guides Library — Operational Blueprints & Systems',
+  title: 'Guides Library — AI Tools, Open Source, Agents & Workflows',
   description:
-    'Browse our complete library of 100% free editorial blueprints, Notion systems, and AI workflows for solo creators, freelancers, and solopreneurs.',
+    'Browse our free library of guides covering newly launched AI tools, free utilities, open-source GitHub repos, AI agents, Claude Code workflows, automation, and productivity systems.',
   openGraph: {
-    title: 'Master Guides Library | Growth Stack Guide',
+    title: 'Guides Library | Growth Stack Guide',
     description:
-      'Field-tested Notion architectures, prompt vaults, and content batching frameworks. 100% free to read without paywalls.',
+      'Independent AI tool breakdowns, open-source spotlights, Claude Code workflows, and practical systems—free to read with zero paywalls.',
   },
 };
 
@@ -36,13 +36,13 @@ export default function BlogIndexPage() {
         <header className="space-y-4 text-left border-b border-[var(--border-color)] pb-8 max-w-4xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[var(--purple-light)] text-[var(--purple-main)] text-xs font-bold uppercase tracking-wider">
             <BookOpen className="w-4 h-4" />
-            <span>100% Free Public Editorial Blueprints</span>
+            <span>Free Public Guides &amp; Breakdowns</span>
           </div>
           <h1 className="font-heading font-extrabold text-2xl sm:text-4xl lg:text-5xl text-[var(--text-dark)] tracking-tight leading-tight">
-            Master Guides &amp; Systems Library
+            AI Tools, Open Source &amp; Guides Library
           </h1>
           <p className="text-sm sm:text-base lg:text-lg text-[var(--text-muted)] leading-relaxed">
-            Step-by-step systems, prompt vaults, and relational Notion tutorials designed for solo operators. Zero guru fluff, zero paywalls, and zero forced account creation.
+            Dated reviews of new AI launches, free utilities, GitHub repositories, AI agents, Claude Code workflows, automation playbooks, and our complete archive of productivity systems.
           </p>
         </header>
 

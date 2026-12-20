@@ -21,17 +21,24 @@ export function compileSearchIndex(): SearchIndexItem[] {
   // 1. Index Registered TSX Articles
   const articles = CORNERSTONE_ARTICLES_META;
   for (const article of articles) {
+    const extraTags = [
+      article.contentFormat,
+      article.pricingStatus,
+      article.handsOnStatus,
+      article.license,
+    ].filter((tag): tag is string => Boolean(tag));
+
     items.push({
       title: article.title,
       description: article.description,
       url: `/blog/${article.slug}/`,
       category: article.category,
       type: 'guide',
-      tags: article.tags,
+      tags: Array.from(new Set([...article.tags, ...extraTags])),
     });
   }
 
-  // 2. Index The 5 Strategic Pillars
+  // 2. Index All Topic Pillars (Core AI + Existing Systems Archive)
   for (const pillar of Object.values(TOPIC_PILLARS)) {
     items.push({
       title: pillar.title,
@@ -39,7 +46,7 @@ export function compileSearchIndex(): SearchIndexItem[] {
       url: `/topics/${pillar.slug}/`,
       category: pillar.slug,
       type: 'topic',
-      tags: [pillar.categoryName, 'knowledge-pillar', 'systems'],
+      tags: [pillar.categoryName, pillar.badge, 'topic-pillar'],
     });
   }
 

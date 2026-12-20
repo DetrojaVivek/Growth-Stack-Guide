@@ -2,19 +2,19 @@ import React from 'react';
 import { X, Check } from 'lucide-react';
 
 const oldWayItems = [
-  '50+ open browser tabs, lost bookmarks, and scattered notes across apps',
-  'Manual time-blocking on static calendars resulting in missed deadlines',
-  'Guessing AI prompts with vague phrasing and inconsistent, poor outputs',
-  'Disorganized client communication, forgotten invoices, and scope creep',
-  'Buying $200+ internet marketing courses packed with generic motivational fluff',
+  'Chasing viral "50 AI tools" threads with no pricing limits or real tests',
+  'Paying monthly SaaS fees when a free or open-source repo solves the problem',
+  'Running unverified scripts or GitHub repos without checking licenses or privacy',
+  'Using AI coding assistants blindly and shipping messy, untested code',
+  'Confusing early lab demos with production-ready tools available today',
 ];
 
 const newWayItems = [
-  'One centralized Notion Second Brain for daily tasks, client SOPs, and content',
-  'Automated time-blocking workflows designed to protect your focus and energy',
-  'Field-tested prompt chains that deliver high-converting copy in minutes',
-  'Streamlined client onboarding portals with transparent deliverables and tracking',
-  '100% free public blueprints and accessible, field-tested $7 to $19 templates',
+  'Dated reviews that clearly state what launched, what changed, and real limits',
+  'Free tools, generous free tiers, and open-source GitHub alternatives shown first',
+  'License, setup difficulty, and maintenance checks before you install anything',
+  'Disciplined Claude Code & AI agent workflows with human verification loops',
+  'Honest labels separating hands-on tests from early future-tech demo analysis',
 ];
 
 export default function OldVsNewComparison() {
@@ -28,10 +28,10 @@ export default function OldVsNewComparison() {
             <span>Work Smarter</span>
           </div>
           <h2 className="font-heading font-extrabold text-xl sm:text-3xl lg:text-4xl text-[var(--text-dark)] tracking-tight">
-            The Old Way vs. The Growth Stack AI Way
+            Hype-Driven AI Lists vs. The Growth Stack Standard
           </h2>
           <p className="text-xs sm:text-base text-[var(--text-muted)] leading-relaxed">
-            See the difference between operating in daily chaos versus executing with systematic digital workflows.
+            How we keep AI tool reviews, open-source spotlights, and coding workflows genuinely useful.
           </p>
         </div>
 
@@ -46,10 +46,10 @@ export default function OldVsNewComparison() {
               </div>
               <div className="min-w-0">
                 <h3 className="font-heading font-bold text-base sm:text-xl text-[var(--text-dark)] leading-tight">
-                  The Old Chaotic Way
+                  Typical AI Hype Lists
                 </h3>
                 <span className="text-xs text-[var(--text-muted)] block mt-0.5">
-                  Scattered, overwhelmed, and reactive
+                  Recycled demos, hidden paywalls, no verification
                 </span>
               </div>
             </div>
@@ -74,10 +74,10 @@ export default function OldVsNewComparison() {
               </div>
               <div>
                 <h3 className="font-heading font-bold text-lg sm:text-xl text-[var(--text-dark)]">
-                  The Growth Stack AI Way
+                  The Growth Stack Standard
                 </h3>
                 <span className="text-xs text-[var(--color-success)] font-semibold">
-                  Organized, automated, and compounding
+                  Verified, open-source-first, and practical
                 </span>
               </div>
             </div>

@@ -26,7 +26,7 @@ export default function AuthorEEAT() {
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] font-medium">
-                Systems Architect &bull; Digital Workflows &bull; Tier-1 English Market Focus
+                Systems Architect &bull; AI Workflows &amp; Open Source &bull; Built for Global Builders
               </p>
             </div>
           </div>

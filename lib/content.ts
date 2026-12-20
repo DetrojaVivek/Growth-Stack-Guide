@@ -19,6 +19,7 @@ export function getAllArticles(): Article[] {
         slug: meta.slug,
         date: meta.date,
         updated: meta.updatedAt,
+        verifiedDate: meta.verifiedDate,
         author: meta.author,
         authorSlug: 'about',
         category: pillar?.title || meta.category,
@@ -29,6 +30,9 @@ export function getAllArticles(): Article[] {
         featured: meta.depthLevel >= 4,
         readingTime: meta.readingTime,
         difficulty: meta.depthLevel <= 2 ? 'Beginner' : meta.depthLevel <= 4 ? 'Intermediate' : 'Advanced',
+        contentFormat: meta.contentFormat,
+        pricingStatus: meta.pricingStatus,
+        handsOnStatus: meta.handsOnStatus,
       },
       content: meta.description,
     };

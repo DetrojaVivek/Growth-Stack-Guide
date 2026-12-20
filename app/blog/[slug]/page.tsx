@@ -17,6 +17,8 @@ import JsonLd from '@/components/JsonLd';
 import BlogCard from '@/components/BlogCard';
 import Callout from '@/components/Callout';
 import GuideRenderer from '@/components/guides/GuideRenderer';
+import { getTopicPillarBySlug } from '@/data/topics';
+import type { TopicPillarSlug } from '@/lib/types';
 import { Clock, Calendar, ShieldCheck, ArrowRight, Info } from 'lucide-react';
 
 interface ArticlePageProps {
@@ -126,7 +128,7 @@ export default async function BlogPostPage({ params }: ArticlePageProps) {
     const related = getTsxRelatedArticles(meta.slug, meta.category, 3);
 
     return (
-      <main id="main-content" className="w-full min-h-screen py-10 sm:py-16 bg-[var(--bg-main)] min-w-0 max-w-full">
+      <article className="w-full min-h-screen py-10 sm:py-16 bg-[var(--bg-main)] min-w-0 max-w-full">
         <div className="max-w-[760px] mx-auto px-4 sm:px-6 space-y-8 sm:space-y-10 min-w-0">
           <JsonLd article={meta} />
           <ArticleHeader meta={meta} />
@@ -139,28 +141,31 @@ export default async function BlogPostPage({ params }: ArticlePageProps) {
                 Related Master Blueprints
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {related.map((rel) => (
-                  <Link
-                    key={rel.slug}
-                    href={`/blog/${rel.slug}/`}
-                    className="p-5 rounded-2xl bg-white border border-[var(--border-color)] hover:border-[var(--purple-main)] shadow-xs transition-all space-y-2 group"
-                  >
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--purple-main)] block">
-                      {rel.category}
-                    </span>
-                    <h3 className="font-heading font-bold text-sm sm:text-base text-[var(--text-dark)] group-hover:text-[var(--purple-main)] transition-colors leading-snug">
-                      {rel.title}
-                    </h3>
-                    <p className="text-xs text-[var(--text-muted)] line-clamp-2 leading-relaxed">
-                      {rel.description}
-                    </p>
-                  </Link>
-                ))}
+                {related.map((rel) => {
+                  const relPillar = getTopicPillarBySlug(rel.category);
+                  return (
+                    <Link
+                      key={rel.slug}
+                      href={`/blog/${rel.slug}/`}
+                      className="p-5 rounded-2xl bg-white border border-[var(--border-color)] hover:border-[var(--purple-main)] shadow-xs transition-all space-y-2 group"
+                    >
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--purple-main)] block">
+                        {relPillar?.categoryName || rel.category}
+                      </span>
+                      <h3 className="font-heading font-bold text-sm sm:text-base text-[var(--text-dark)] group-hover:text-[var(--purple-main)] transition-colors leading-snug">
+                        {rel.title}
+                      </h3>
+                      <p className="text-xs text-[var(--text-muted)] line-clamp-2 leading-relaxed">
+                        {rel.description}
+                      </p>
+                    </Link>
+                  );
+                })}
               </div>
             </section>
           )}
         </div>
-      </main>
+      </article>
     );
   }
 
@@ -179,6 +184,29 @@ export default async function BlogPostPage({ params }: ArticlePageProps) {
   return (
     <article className="w-full py-10 sm:py-16 bg-[var(--bg-main)] min-w-0 max-w-full">
       <div className="max-w-[760px] mx-auto px-4 sm:px-6 space-y-8 sm:space-y-10 min-w-0 max-w-full">
+        <JsonLd
+          article={{
+            slug: legacyArticle.slug,
+            title: legacyArticle.frontmatter.title,
+            description: legacyArticle.frontmatter.description,
+            date: legacyArticle.frontmatter.date,
+            updatedAt: legacyArticle.frontmatter.updated,
+            author: legacyArticle.frontmatter.author,
+            category: legacyArticle.frontmatter.categorySlug as TopicPillarSlug,
+            tags: legacyArticle.frontmatter.tags,
+            targetAudience: 'both',
+            problemSolved: legacyArticle.frontmatter.description,
+            intentLevel: 'implementation',
+            depthLevel: 3,
+            originalValueElements: ['framework'],
+            qualityScore: 90,
+            featuredImage: legacyArticle.frontmatter.cover,
+            readingTime: legacyArticle.frontmatter.readingTime || 8,
+            contentType: 'blog',
+            faqs: legacyArticle.frontmatter.faqs,
+          }}
+          faqs={legacyArticle.frontmatter.faqs}
+        />
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-[var(--text-muted)] text-left flex-wrap">
           <Link href="/" className="hover:text-[var(--text-dark)] transition-colors">

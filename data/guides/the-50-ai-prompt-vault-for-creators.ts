@@ -28,7 +28,7 @@ export const the50AiPromptVaultForCreatorsGuide: Article = {
     faqs: [
       {
         question: 'Which AI models work best with these 50 prompts?',
-        answer: 'These prompt chains are tested primarily on Claude 3.5 Sonnet and ChatGPT Plus (GPT-4o), but they function reliably on free ChatGPT and Google Gemini as well.',
+        answer: 'These prompt chains are tested primarily on Claude and ChatGPT, and they function reliably on free tiers and Google Gemini as well.',
       },
       {
         question: 'How do I prevent AI from sounding generic or robotic?',
@@ -59,14 +59,14 @@ export const the50AiPromptVaultForCreatorsGuide: Article = {
     },
     {
       type: 'paragraph',
-      content: 'To get elite, authentic outputs from Large Language Models like Claude 3.5 Sonnet or ChatGPT, you must treat the model as a **junior research assistant with zero context**. You must specify:',
+      content: 'To get elite, authentic outputs from Large Language Models like Claude or ChatGPT, you must treat the model as a **junior research assistant with zero context**. You must specify:',
     },
     {
       type: 'list',
       ordered: true,
       items: [
         '**The Exact Operational Role:** Who the AI is speaking as.',
-        '**The Target Audience Persona:** Who specifically is reading (e.g., a solo freelance designer in the US working 50+ hours a week).',
+        '**The Target Audience Persona:** Who specifically is reading (e.g., a solo freelance designer working 50+ hours a week).',
         '**Negative Constraints:** Explicitly forbidding corporate jargon, generic transitions, and hollow adjectives.',
         '**Few-Shot Structure:** Providing the exact structural template of the expected response.',
       ],
@@ -110,7 +110,7 @@ Example format: "Stop doing [COMMON HABIT]. Here is what 6-figure solo creators 
       type: 'code',
       language: 'text',
       code: `Task: Write 7 data-anchored hooks explaining how [SYSTEM] eliminates [NUMBER] hours of weekly administrative friction.
-Target Audience: US-based freelancers and solo digital operators.
+Target Audience: Freelancers and solo digital operators worldwide.
 Tone: Calm, analytical, authoritative. No exclamation marks.`,
     },
     {
@@ -199,7 +199,7 @@ Tone: Calm, analytical, authoritative. No exclamation marks.`,
     {
       type: 'code',
       language: 'text',
-      code: `Generate 10 keyword-rich Pinterest pin titles targeting US search volume for [KEYWORD]. Must include year (2026) and actionable benefit.`,
+      code: `Generate 10 keyword-rich Pinterest pin titles targeting high-intent search queries for [KEYWORD]. Include the current year and a clear, actionable benefit.`,
     },
     {
       type: 'heading',

@@ -327,7 +327,73 @@ export const freelanceClientOnboardingChecklistMeta: BlogPostMeta = {
   relatedResources: ['ai-creator-productivity-kit', 'solopreneur-weekly-review-checklist'],
 };
 
+export const claudeMemGuideMeta: BlogPostMeta = {
+  slug: 'claude-mem-github-persistent-memory-guide',
+  title: 'claude-mem Explained: Open-Source Persistent Memory for Claude Code & AI Coding Agents',
+  description:
+    'Learn what thedotmack/claude-mem is, how it stops AI coding agents from forgetting your project across sessions, how to install it, its Apache-2.0 license, and key privacy checks.',
+  date: '2026-12-20',
+  updatedAt: '2026-12-20',
+  verifiedDate: '2026-12-20',
+  author: 'Vivek',
+  category: 'open-source-github',
+  tags: [
+    'claude-mem',
+    'claude-code',
+    'open-source-ai',
+    'github-repos',
+    'ai-coding-agents',
+    'persistent-memory',
+    'cursor-ai',
+    'apache-2.0',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'AI coding agents forget architecture decisions, bug fixes, and project rules every time you start a new session, wasting time and tokens.',
+  intentLevel: 'implementation',
+  depthLevel: 4,
+  originalValueElements: ['workflow', 'checklist', 'practical-example'],
+  qualityScore: 97,
+  featuredImage: '/images/guides/ai-weekly-planning-sprint-claude-chatgpt.jpg',
+  readingTime: 7,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://claude-mem.ai',
+  githubUrl: 'https://github.com/thedotmack/claude-mem',
+  license: 'Apache-2.0',
+  faqs: [
+    {
+      question: 'What is claude-mem in simple words?',
+      answer:
+        'claude-mem is an open-source memory plugin for AI coding agents like Claude Code and Cursor. It saves short summaries of what you fixed and decided in each coding session, then feeds that context back automatically when you start a new session.',
+    },
+    {
+      question: 'Is claude-mem free and open source?',
+      answer:
+        'Yes. The core repository on GitHub (thedotmack/claude-mem) is open source under the Apache License 2.0, which allows personal, commercial, and private use.',
+    },
+    {
+      question: 'Where does claude-mem store my data?',
+      answer:
+        'By default, observations are stored locally on your machine inside ~/.claude-mem/ using an SQLite database (claude-mem.db) and local logs. Optional cloud sync is available separately.',
+    },
+    {
+      question: 'Why should I use npx claude-mem install instead of npm install -g claude-mem?',
+      answer:
+        'Running npx claude-mem install runs the interactive setup that checks dependencies and wires up session lifecycle hooks for your coding agents. Installing the package globally with npm alone does not automatically configure those hooks.',
+    },
+    {
+      question: 'Does claude-mem only work with Claude Code?',
+      answer:
+        'No. Official documentation lists support for multiple coding agents and tools including Claude Code, Cursor, Codex, GitHub Copilot, Gemini, OpenCode, OpenClaw, and Hermes.',
+    },
+  ],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
+  claudeMemGuideMeta,
   onboardingMeta,
   weeklyPlanningMeta,
   crmMeta,

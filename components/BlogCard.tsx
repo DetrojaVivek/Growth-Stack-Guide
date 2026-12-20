@@ -31,11 +31,16 @@ export default function BlogCard({ article, featured = false }: BlogCardProps) {
             loading="lazy"
           />
         </picture>
-        <div className="absolute top-3 left-3 flex items-center gap-2">
+        <div className="absolute top-3 left-3 flex items-center gap-1.5 flex-wrap right-3">
           <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white/95 backdrop-blur-xs text-[var(--purple-main)] shadow-xs border border-[var(--border-color)]">
             {article.category}
           </span>
-          {article.featured && (
+          {article.pricingStatus && (
+            <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#ECFDF5] text-[#065F46] shadow-xs border border-[#A7F3D0]">
+              {article.pricingStatus}
+            </span>
+          )}
+          {!article.pricingStatus && article.featured && (
             <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[var(--primary-yellow)] text-[var(--text-dark)] shadow-xs">
               Featured
             </span>
