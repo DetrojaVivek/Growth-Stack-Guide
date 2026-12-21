@@ -1,8 +1,9 @@
 # Growth Stack Guide
 
-> Independent, hype-free guide to newly launched AI tools, recently updated AI features, genuinely free AI utilities, open-source AI projects, standout GitHub repositories, AI agents, Claude Code & AI coding workflows, automation for creators and freelancers, and future technology demonstrations.
+> Independent, hype-free guide to newly launched AI tools, recently updated AI features, free AI utilities, open-source AI projects, standout GitHub repositories, AI agents, Claude Code workflows, automation for creators and freelancers, and future technology demonstrations.
 
 Site: https://growthstackguide.com/
+Sitemap: https://growthstackguide.com/sitemap.xml
 RSS Feed: https://growthstackguide.com/feed.xml
 Editorial & Testing Policy: https://growthstackguide.com/editorial-policy/
 Affiliate Disclosure: https://growthstackguide.com/affiliate-disclosure/
@@ -16,6 +17,15 @@ Affiliate Disclosure: https://growthstackguide.com/affiliate-disclosure/
 - [Claude Code & AI Coding Workflows](https://growthstackguide.com/topics/ai-coding/): Real-world Claude Code setups, CLI coding habits, and AI-assisted development workflows.
 - [AI Automation & Future Tech Demos](https://growthstackguide.com/topics/ai-automation-future/): Automation pipelines for creators and freelancers plus grounded analyses of emerging technology demos.
 
+## Featured Open-Source & AI Guides
+
+- [OpenMontage Review: Features, Setup & Costs (2026)](https://growthstackguide.com/blog/openmontage-review/): AGPL-3.0 agentic video production system vs. OpenMontage Studio desktop app.
+- [claude-mem Explained: Persistent Memory for AI Coding Agents](https://growthstackguide.com/blog/claude-mem-github-persistent-memory-guide/): Apache-2.0 local SQLite memory plugin for Claude Code, Cursor, Codex, and Copilot.
+- [HyperFrames Review: Open-Source HTML-to-Video Engine](https://growthstackguide.com/blog/hyperframes-review/): Apache-2.0 HTML/CSS/JS rendering to MP4 via headless Chrome and FFmpeg.
+- [browser-use Explained: Browser Automation for AI Agents](https://growthstackguide.com/blog/browser-use-explained/): MIT-licensed Python framework with local Playwright/Ollama vs. cloud cost breakdown.
+- [Superpowers for Claude Code](https://growthstackguide.com/blog/superpowers-claude-code/): MIT-licensed Markdown skills workflow for planning, Git worktrees, TDD, and review.
+- [Claude Code GitHub Action Guide](https://growthstackguide.com/blog/claude-code-github-action/): Official MIT GitHub Action setup, read-only review YAML, Bedrock/Vertex auth, and security tips.
+
 ## Key Directories & Resources
 
 - [All Guides & Blueprints](https://growthstackguide.com/blog/)
@@ -27,7 +37,7 @@ Affiliate Disclosure: https://growthstackguide.com/affiliate-disclosure/
 
 ## Editorial Standards
 
-- Global English audience (international clarity, USD pricing notes with free-tier and regional caveats).
-- Clear verification labels separating hands-on tested workflows from early docs/demo analyses.
+- Global English audience (clear plain English, USD pricing notes with free-tier and regional caveats).
+- Clear verification labels separating hands-on tested workflows from documentation-based evaluations and early demo analyses.
 - Free and open-source alternatives are always presented alongside paid tools.
 - No paid placements to alter review scores or rankings.

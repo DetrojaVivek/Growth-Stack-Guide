@@ -9,8 +9,16 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/search/', '/search'],
       },
       {
-        userAgent: 'Pinterestbot',
+        userAgent: [
+          'Pinterestbot',
+          'OAI-SearchBot',
+          'GPTBot',
+          'ClaudeBot',
+          'PerplexityBot',
+          'Google-Extended',
+        ],
         allow: '/',
+        disallow: ['/search/', '/search'],
       },
     ],
     sitemap: 'https://growthstackguide.com/sitemap.xml',

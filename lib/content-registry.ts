@@ -16,6 +16,11 @@ import {
   freeNotionCrmMeta,
   freelanceClientOnboardingChecklistMeta,
   claudeMemGuideMeta,
+  openMontageReviewMeta,
+  hyperframesReviewMeta,
+  browserUseExplainedMeta,
+  superpowersClaudeCodeMeta,
+  claudeCodeGithubActionMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -32,6 +37,11 @@ const AiWritingToolsArticle = dynamic(() => import('@/content/blog/best-ai-writi
 const FreeNotionCrmArticle = dynamic(() => import('@/content/blog/free-notion-crm-for-freelancers'), { ssr: true });
 const FreelanceClientOnboardingChecklistArticle = dynamic(() => import('@/content/blog/freelance-client-onboarding-checklist'), { ssr: true });
 const ClaudeMemGuideArticle = dynamic(() => import('@/content/blog/claude-mem-github-persistent-memory-guide'), { ssr: true });
+const OpenMontageReviewArticle = dynamic(() => import('@/content/blog/openmontage-review'), { ssr: true });
+const HyperFramesReviewArticle = dynamic(() => import('@/content/blog/hyperframes-review'), { ssr: true });
+const BrowserUseExplainedArticle = dynamic(() => import('@/content/blog/browser-use-explained'), { ssr: true });
+const SuperpowersClaudeCodeArticle = dynamic(() => import('@/content/blog/superpowers-claude-code'), { ssr: true });
+const ClaudeCodeGitHubActionArticle = dynamic(() => import('@/content/blog/claude-code-github-action'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -39,6 +49,11 @@ export interface RegisteredArticle {
 }
 
 export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
+  'claude-code-github-action': { Component: ClaudeCodeGitHubActionArticle, meta: claudeCodeGithubActionMeta },
+  'superpowers-claude-code': { Component: SuperpowersClaudeCodeArticle, meta: superpowersClaudeCodeMeta },
+  'browser-use-explained': { Component: BrowserUseExplainedArticle, meta: browserUseExplainedMeta },
+  'hyperframes-review': { Component: HyperFramesReviewArticle, meta: hyperframesReviewMeta },
+  'openmontage-review': { Component: OpenMontageReviewArticle, meta: openMontageReviewMeta },
   'claude-mem-github-persistent-memory-guide': { Component: ClaudeMemGuideArticle, meta: claudeMemGuideMeta },
   'client-onboarding-system': { Component: ClientOnboardingArticle, meta: onboardingMeta },
   'ai-weekly-planning-system': { Component: AiWeeklyPlanningArticle, meta: weeklyPlanningMeta },

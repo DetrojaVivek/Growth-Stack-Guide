@@ -392,7 +392,293 @@ export const claudeMemGuideMeta: BlogPostMeta = {
   ],
 };
 
+export const openMontageReviewMeta: BlogPostMeta = {
+  slug: 'openmontage-review',
+  title: 'OpenMontage Review: Features, Setup & Costs (2026)',
+  description:
+    'An honest, documentation-based review of OpenMontage: how its AI-agent video production pipelines work, Windows/Mac setup, AGPL-3.0 license, and real free vs. paid costs.',
+  date: '2026-12-21',
+  updatedAt: '2026-12-21',
+  verifiedDate: '2026-12-21',
+  author: 'Vivek',
+  category: 'open-source-github',
+  tags: [
+    'openmontage-review',
+    'openmontage-github',
+    'open-source-ai-video',
+    'ai-agent-video',
+    'claude-code',
+    'remotion',
+    'hyperframes',
+    'ffmpeg',
+    'agpl-3.0',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Creators and developers want an open-source, customizable end-to-end AI video production pipeline instead of disconnected single-clip generators and locked SaaS subscriptions.',
+  intentLevel: 'decision-making',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/openmontage-review.jpg',
+  readingTime: 11,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://openmontage.video/',
+  githubUrl: 'https://github.com/OpenMontageInc/OpenMontage',
+  license: 'AGPL-3.0',
+  faqs: [
+    {
+      question: 'What is OpenMontage?',
+      answer:
+        'OpenMontage is an open-source, agentic video production system that uses your AI coding assistant to research, script, gather assets, edit, subtitle, and render complete multi-scene videos locally or with optional cloud APIs.',
+    },
+    {
+      question: 'Is OpenMontage free?',
+      answer:
+        'The open-source repository (AGPL-3.0) is free to download and run. Local editing, FFmpeg assembly, and offline Piper TTS cost nothing. Cloud AI video, image, and voice providers charge usage fees through their own APIs.',
+    },
+    {
+      question: 'Does OpenMontage require API keys?',
+      answer:
+        'No for basic local and keyless workflows (such as offline Piper TTS and local FFmpeg/Remotion rendering). Yes if you want cloud-hosted AI video, voice, or image generation models.',
+    },
+    {
+      question: 'What is the difference between OpenMontage and OpenMontage Studio?',
+      answer:
+        'OpenMontage is the free self-setup AGPL-3.0 GitHub project. OpenMontage Studio (openmontage.video) is a separate desktop app offering a visual interface, optional credit packs ($10 pay-as-you-go or from $20/month), and native ComfyUI/Blender integration.',
+    },
+  ],
+};
+
+export const hyperframesReviewMeta: BlogPostMeta = {
+  slug: 'hyperframes-review',
+  title: 'HyperFrames Review: Open-Source HTML-to-Video Engine for AI Agents (2026)',
+  description:
+    'How heygen-com/hyperframes turns plain HTML, CSS, and JavaScript into MP4 videos locally via headless Chrome and FFmpeg, plus Windows fixes and AI agent plugins.',
+  date: '2026-12-21',
+  updatedAt: '2026-12-21',
+  verifiedDate: '2026-12-21',
+  author: 'Vivek',
+  category: 'ai-automation-future',
+  tags: [
+    'hyperframes',
+    'heygen-hyperframes',
+    'html-to-video',
+    'open-source-video',
+    'ai-video-automation',
+    'claude-code',
+    'ffmpeg',
+    'apache-2.0',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Manual timeline video editing is slow for repeatable clips, and React-based video projects add unnecessary build overhead for AI coding agents.',
+  intentLevel: 'decision-making',
+  depthLevel: 4,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/hyperframes-review.jpg',
+  readingTime: 9,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://github.com/heygen-com/hyperframes',
+  githubUrl: 'https://github.com/heygen-com/hyperframes',
+  license: 'Apache-2.0',
+  faqs: [
+    {
+      question: 'Is HyperFrames completely free?',
+      answer:
+        'Yes. The open-source HyperFrames repository (heygen-com/hyperframes) is licensed under Apache-2.0 and renders locally on your machine using headless Chrome and FFmpeg with zero render fees or watermarks.',
+    },
+    {
+      question: 'Do I need to know React to use HyperFrames?',
+      answer:
+        'No. Unlike React-based video frameworks, HyperFrames uses plain HTML, CSS, and JavaScript animations, making it easier for beginners and AI coding agents alike.',
+    },
+    {
+      question: 'Can I use HyperFrames with Claude Code?',
+      answer:
+        'Yes. You can install the official plugin via "claude plugin marketplace add heygen-com/hyperframes" and "claude plugin install hyperframes@hyperframes" so Claude Code follows HyperFrames timing and layout conventions.',
+    },
+  ],
+};
+
+export const browserUseExplainedMeta: BlogPostMeta = {
+  slug: 'browser-use-explained',
+  title: 'browser-use Explained: Open-Source Browser Automation for AI Agents (2026)',
+  description:
+    'Understand how browser-use connects LLMs to real Chromium browsers, how to install a pinned version safely, free local Ollama vs. cloud pricing ($0.06/browser-hr), and security rules.',
+  date: '2026-12-21',
+  updatedAt: '2026-12-21',
+  verifiedDate: '2026-12-21',
+  author: 'Vivek',
+  category: 'ai-agents',
+  tags: [
+    'browser-use',
+    'ai-browser-agent',
+    'web-automation',
+    'playwright',
+    'ollama',
+    'open-source-ai',
+    'python-agents',
+    'mit-license',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Traditional selector-based browser scripts break whenever website layouts change, while unguarded AI agents waste tokens and carry prompt-injection risks.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/browser-use-explained.jpg',
+  readingTime: 9,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://github.com/browser-use/browser-use',
+  githubUrl: 'https://github.com/browser-use/browser-use',
+  license: 'MIT',
+  faqs: [
+    {
+      question: 'Is browser-use free to use?',
+      answer:
+        'Yes, the core Python framework is open source under the MIT license. Running locally with Playwright and Ollama costs $0 in software fees, while cloud LLM APIs and Browser Use Cloud browsers ($0.06/browser-hour) are billed separately.',
+    },
+    {
+      question: 'Can I run browser-use without paying for OpenAI or Anthropic?',
+      answer:
+        'Yes. You can connect local models via Ollama. Just note that smaller local models make more navigation mistakes on complex websites than frontier cloud models.',
+    },
+    {
+      question: 'Why do the docs recommend pinning browser-use with ==?',
+      answer:
+        'Because the library evolves rapidly. Pinning an exact version (such as browser-use==1.0.12) keeps your existing scripts from breaking unexpectedly after a minor upgrade.',
+    },
+  ],
+};
+
+export const superpowersClaudeCodeMeta: BlogPostMeta = {
+  slug: 'superpowers-claude-code',
+  title: 'Superpowers for Claude Code: How Structured Skills Stop Messy AI Coding',
+  description:
+    'A practical guide to obra/superpowers: MIT-licensed Markdown skills that guide Claude Code, Cursor, Codex, and OpenCode through planning, Git worktrees, TDD, and reviews.',
+  date: '2026-12-21',
+  updatedAt: '2026-12-21',
+  verifiedDate: '2026-12-21',
+  author: 'Vivek',
+  category: 'ai-coding',
+  tags: [
+    'superpowers',
+    'obra-superpowers',
+    'claude-code',
+    'ai-coding-workflows',
+    'tdd',
+    'git-worktrees',
+    'cursor-ai',
+    'mit-license',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'AI coding agents jump straight into multi-file rewrites without planning or writing tests, leaving developers with tangled diffs and hard-to-debug regressions.',
+  intentLevel: 'implementation',
+  depthLevel: 4,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/superpowers-claude-code.jpg',
+  readingTime: 8,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://github.com/obra/superpowers',
+  githubUrl: 'https://github.com/obra/superpowers',
+  license: 'MIT',
+  faqs: [
+    {
+      question: 'Is obra/superpowers free and open source?',
+      answer:
+        'Yes. Superpowers is licensed under the MIT License and free to use, inspect, and customize. You only pay for whatever AI coding tool or API model you already use.',
+    },
+    {
+      question: 'Does Superpowers replace CLAUDE.md?',
+      answer:
+        'No. Use CLAUDE.md for your project-specific commands, architecture rules, and conventions. Superpowers sits alongside it to enforce a disciplined engineering process.',
+    },
+    {
+      question: 'Which coding agent works best with Superpowers?',
+      answer:
+        'Claude Code currently has the most reliable integration because its plugin marketplace supports session-start hooks that load skills consistently.',
+    },
+  ],
+};
+
+export const claudeCodeGithubActionMeta: BlogPostMeta = {
+  slug: 'claude-code-github-action',
+  title: 'Claude Code GitHub Action Guide: Automate PR Reviews & Bug Fixes Safely',
+  description:
+    'Step-by-step setup guide for anthropics/claude-code-action: copy-ready workflow YAML, least-privilege permissions, Bedrock/Vertex auth, and allowed_non_write_users security tips.',
+  date: '2026-12-21',
+  updatedAt: '2026-12-21',
+  verifiedDate: '2026-12-21',
+  author: 'Vivek',
+  category: 'ai-coding',
+  tags: [
+    'claude-code-action',
+    'github-actions',
+    'ai-code-review',
+    'claude-code',
+    'ci-cd-automation',
+    'bedrock',
+    'vertex-ai',
+    'mit-license',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Manual pull request triage and small bug fixes slow down repositories, while giving random third-party AI bots write access creates security exposure.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/claude-code-github-action.jpg',
+  readingTime: 9,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://github.com/anthropics/claude-code-action',
+  githubUrl: 'https://github.com/anthropics/claude-code-action',
+  license: 'MIT',
+  faqs: [
+    {
+      question: 'Is anthropics/claude-code-action free?',
+      answer:
+        'The GitHub Action itself is open source under the MIT License and free to install. You pay for GitHub Actions runner minutes (if applicable) and API/cloud model usage through Anthropic, Bedrock, or Vertex AI.',
+    },
+    {
+      question: 'Can random strangers trigger @claude on my public repo?',
+      answer:
+        'No. By default, only users with repository write access can trigger the action. Only change allowed_non_write_users if you understand prompt-injection risks and lock down permissions to minimal scopes.',
+    },
+    {
+      question: 'Can I use it strictly for code reviews without letting it push code?',
+      answer:
+        'Yes. Change "contents: write" to "contents: read" in the workflow permissions block so Claude can read diffs and comment without modifying branches.',
+    },
+  ],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
+  claudeCodeGithubActionMeta,
+  superpowersClaudeCodeMeta,
+  browserUseExplainedMeta,
+  hyperframesReviewMeta,
+  openMontageReviewMeta,
   claudeMemGuideMeta,
   onboardingMeta,
   weeklyPlanningMeta,
