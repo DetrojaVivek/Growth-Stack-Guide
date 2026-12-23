@@ -19,6 +19,7 @@ Affiliate Disclosure: https://growthstackguide.com/affiliate-disclosure/
 
 ## Featured Open-Source & AI Guides
 
+- [How to Make Free AI Reels in Google Antigravity (4-Step $0 Setup)](https://growthstackguide.com/blog/free-ai-reels-google-antigravity-setup/): Free workflow pairing HyperFrames, FFmpeg, faster-whisper, edge-tts, and reusable .agents/rules/ style sheets.
 - [OpenMontage Review: Features, Setup & Costs (2026)](https://growthstackguide.com/blog/openmontage-review/): AGPL-3.0 agentic video production system vs. OpenMontage Studio desktop app.
 - [claude-mem Explained: Persistent Memory for AI Coding Agents](https://growthstackguide.com/blog/claude-mem-github-persistent-memory-guide/): Apache-2.0 local SQLite memory plugin for Claude Code, Cursor, Codex, and Copilot.
 - [HyperFrames Review: Open-Source HTML-to-Video Engine](https://growthstackguide.com/blog/hyperframes-review/): Apache-2.0 HTML/CSS/JS rendering to MP4 via headless Chrome and FFmpeg.

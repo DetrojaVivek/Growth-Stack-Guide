@@ -21,6 +21,7 @@ import {
   browserUseExplainedMeta,
   superpowersClaudeCodeMeta,
   claudeCodeGithubActionMeta,
+  freeAiReelsAntigravityMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -42,6 +43,7 @@ const HyperFramesReviewArticle = dynamic(() => import('@/content/blog/hyperframe
 const BrowserUseExplainedArticle = dynamic(() => import('@/content/blog/browser-use-explained'), { ssr: true });
 const SuperpowersClaudeCodeArticle = dynamic(() => import('@/content/blog/superpowers-claude-code'), { ssr: true });
 const ClaudeCodeGitHubActionArticle = dynamic(() => import('@/content/blog/claude-code-github-action'), { ssr: true });
+const FreeAiReelsAntigravityArticle = dynamic(() => import('@/content/blog/free-ai-reels-google-antigravity-setup'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -49,6 +51,7 @@ export interface RegisteredArticle {
 }
 
 export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
+  'free-ai-reels-google-antigravity-setup': { Component: FreeAiReelsAntigravityArticle, meta: freeAiReelsAntigravityMeta },
   'claude-code-github-action': { Component: ClaudeCodeGitHubActionArticle, meta: claudeCodeGithubActionMeta },
   'superpowers-claude-code': { Component: SuperpowersClaudeCodeArticle, meta: superpowersClaudeCodeMeta },
   'browser-use-explained': { Component: BrowserUseExplainedArticle, meta: browserUseExplainedMeta },

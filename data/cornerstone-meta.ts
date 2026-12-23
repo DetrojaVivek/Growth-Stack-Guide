@@ -673,7 +673,67 @@ export const claudeCodeGithubActionMeta: BlogPostMeta = {
   ],
 };
 
+export const freeAiReelsAntigravityMeta: BlogPostMeta = {
+  slug: 'free-ai-reels-google-antigravity-setup',
+  title: 'How to Make Free AI Reels in Google Antigravity (4-Step $0 Setup Guide)',
+  description:
+    'Step-by-step $0 setup for vertical Reels and Shorts in Google Antigravity on Windows, MacBook, and Linux using HyperFrames, FFmpeg, faster-whisper, edge-tts, and auto-setup prompts.',
+  date: '2026-12-23',
+  updatedAt: '2026-12-23',
+  verifiedDate: '2026-12-23',
+  author: 'Vivek',
+  category: 'ai-automation-future',
+  tags: [
+    'google-antigravity',
+    'free-ai-reels',
+    'hyperframes',
+    'ffmpeg',
+    'faster-whisper',
+    'edge-tts',
+    'ai-video-automation',
+    'youtube-shorts',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Creators want repeatable 9:16 Reels and Shorts without monthly video editor fees, watermarks, or manual timeline captioning.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['workflow', 'checklist', 'comparison-matrix', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/free-ai-reels-google-antigravity-setup.jpg',
+  readingTime: 11,
+  contentType: 'blog',
+  contentFormat: 'automation',
+  pricingStatus: 'Free',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://antigravity.google',
+  githubUrl: 'https://github.com/heygen-com/hyperframes',
+  faqs: [
+    {
+      question: 'Is making Reels in Google Antigravity really $0?',
+      answer:
+        'Yes for software fees. Google Antigravity offers a free individual tier with a weekly usage limit, and HyperFrames, FFmpeg, faster-whisper, and edge-tts are all free to install and use.',
+    },
+    {
+      question: 'What happens if I hit the weekly limit on Antigravity’s free plan?',
+      answer:
+        'Autonomous agent actions pause until your weekly quota resets. Short 20 to 60 second videos, concise prompts, and reusing one saved style rule help stretch your allowance further.',
+    },
+    {
+      question: 'Do I need a powerful GPU for Whisper and HyperFrames?',
+      answer:
+        'No. Both HyperFrames rendering and faster-whisper transcription run on a normal CPU for short vertical clips. A GPU only speeds up longer batch transcription jobs.',
+    },
+    {
+      question: 'Can I use my own recorded voice instead of Edge TTS?',
+      answer:
+        'Yes. Drop a .wav or .mp3 recording into voiceovers/ and run the voiceover prompt. Using your own voice also avoids relying on an external TTS service.',
+    },
+  ],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
+  freeAiReelsAntigravityMeta,
   claudeCodeGithubActionMeta,
   superpowersClaudeCodeMeta,
   browserUseExplainedMeta,
