@@ -9,32 +9,38 @@ export interface FAQItem {
 interface FAQProps {
   title?: string;
   items: FAQItem[];
+  includeSchema?: boolean;
 }
 
 export default function FAQ({
   title = 'Frequently Asked Questions',
   items,
+  includeSchema = true,
 }: FAQProps) {
-  // Generate FAQPage JSON-LD schema
-  const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
+  // Generate FAQPage JSON-LD schema when not already emitted by JsonLd
+  const schema = includeSchema
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: items.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
+        })),
+      }
+    : null;
 
   return (
     <section className="my-10 space-y-4 text-left">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-      />
+      {schema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      )}
 
       <div className="flex items-center gap-2">
         <div className="w-7 h-7 rounded-lg bg-[var(--purple-light)] text-[var(--purple-main)] flex items-center justify-center">

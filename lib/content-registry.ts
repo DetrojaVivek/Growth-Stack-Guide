@@ -22,6 +22,9 @@ import {
   superpowersClaudeCodeMeta,
   claudeCodeGithubActionMeta,
   freeAiReelsAntigravityMeta,
+  freeLlmApiMeta,
+  chatgptPhotoCodesMeta,
+  claudeGoogleDriveMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -44,6 +47,9 @@ const BrowserUseExplainedArticle = dynamic(() => import('@/content/blog/browser-
 const SuperpowersClaudeCodeArticle = dynamic(() => import('@/content/blog/superpowers-claude-code'), { ssr: true });
 const ClaudeCodeGitHubActionArticle = dynamic(() => import('@/content/blog/claude-code-github-action'), { ssr: true });
 const FreeAiReelsAntigravityArticle = dynamic(() => import('@/content/blog/free-ai-reels-google-antigravity-setup'), { ssr: true });
+const FreeLlmApiGuideArticle = dynamic(() => import('@/content/blog/freellmapi-setup-guide-truth'), { ssr: true });
+const ChatGptPhotoCodesArticle = dynamic(() => import('@/content/blog/chatgpt-photo-editing-slash-codes'), { ssr: true });
+const OrganizeGoogleDriveClaudeArticle = dynamic(() => import('@/content/blog/organize-google-drive-with-claude'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -51,6 +57,9 @@ export interface RegisteredArticle {
 }
 
 export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
+  'organize-google-drive-with-claude': { Component: OrganizeGoogleDriveClaudeArticle, meta: claudeGoogleDriveMeta },
+  'chatgpt-photo-editing-slash-codes': { Component: ChatGptPhotoCodesArticle, meta: chatgptPhotoCodesMeta },
+  'freellmapi-setup-guide-truth': { Component: FreeLlmApiGuideArticle, meta: freeLlmApiMeta },
   'free-ai-reels-google-antigravity-setup': { Component: FreeAiReelsAntigravityArticle, meta: freeAiReelsAntigravityMeta },
   'claude-code-github-action': { Component: ClaudeCodeGitHubActionArticle, meta: claudeCodeGithubActionMeta },
   'superpowers-claude-code': { Component: SuperpowersClaudeCodeArticle, meta: superpowersClaudeCodeMeta },

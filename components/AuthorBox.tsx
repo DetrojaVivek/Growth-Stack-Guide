@@ -24,7 +24,7 @@ export default function AuthorBox() {
         </div>
 
         <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
-          Vivek tests and documents operating frameworks, minimal Notion architectures, and autonomous AI prompt workflows for solo operators and US freelancers. Every blueprint is tested in production before publication.
+          Vivek reviews AI tools, open-source repositories, and workflow systems for global builders, creators, and solo operators. Every guide labels whether it comes from hands-on testing, documentation review, or early demo analysis.
         </p>
 
         <div className="pt-1">

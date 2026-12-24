@@ -3,6 +3,7 @@
 > Independent, hype-free guide to newly launched AI tools, recently updated AI features, free AI utilities, open-source AI projects, standout GitHub repositories, AI agents, Claude Code workflows, automation for creators and freelancers, and future technology demonstrations.
 
 Site: https://growthstackguide.com/
+Full Reference File: https://growthstackguide.com/llms-full.txt
 Sitemap: https://growthstackguide.com/sitemap.xml
 RSS Feed: https://growthstackguide.com/feed.xml
 Editorial & Testing Policy: https://growthstackguide.com/editorial-policy/
@@ -19,6 +20,9 @@ Affiliate Disclosure: https://growthstackguide.com/affiliate-disclosure/
 
 ## Featured Open-Source & AI Guides
 
+- [Organize Google Drive With Claude Safely (Plan-First Guide)](https://growthstackguide.com/blog/organize-google-drive-with-claude/): Native connector limits vs. remote Drive MCP, plan-only prompts, 7-folder taxonomy, and dry-run Apps Script prompt.
+- [ChatGPT Photo Editing Codes: Real Setup Prompt (No Myths)](https://growthstackguide.com/blog/chatgpt-photo-editing-slash-codes/): Truth about /identitylock, /studioquality, and /upscale plus Custom Instructions macro dictionary.
+- [FreeLLMAPI Guide: 10.1B Free Tokens Claim & Honest Setup](https://growthstackguide.com/blog/freellmapi-setup-guide-truth/): BYOK reality check, HTTP 429 failover, AES-256-GCM key storage, and OmniRoute/LiteLLM comparison.
 - [How to Make Free AI Reels in Google Antigravity (4-Step $0 Setup)](https://growthstackguide.com/blog/free-ai-reels-google-antigravity-setup/): Free workflow pairing HyperFrames, FFmpeg, faster-whisper, edge-tts, and reusable .agents/rules/ style sheets.
 - [OpenMontage Review: Features, Setup & Costs (2026)](https://growthstackguide.com/blog/openmontage-review/): AGPL-3.0 agentic video production system vs. OpenMontage Studio desktop app.
 - [claude-mem Explained: Persistent Memory for AI Coding Agents](https://growthstackguide.com/blog/claude-mem-github-persistent-memory-guide/): Apache-2.0 local SQLite memory plugin for Claude Code, Cursor, Codex, and Copilot.

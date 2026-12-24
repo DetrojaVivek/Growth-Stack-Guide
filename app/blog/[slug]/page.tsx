@@ -49,6 +49,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     return {
       title: meta.title,
       description: meta.description,
+      keywords: meta.tags,
       alternates: {
         canonical: `/blog/${params.slug}/`,
       },

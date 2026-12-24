@@ -1,0 +1,66 @@
+# Growth Stack Guide — Full AI & Search Reference (llms-full.txt)
+
+> Independent, hype-free coverage of newly launched AI tools, free utilities, open-source AI projects, GitHub repositories, AI agents, Claude Code workflows, and creator automation. Updated December 24, 2026.
+
+Site: https://growthstackguide.com/
+Compact Index: https://growthstackguide.com/llms.txt
+Sitemap: https://growthstackguide.com/sitemap.xml
+RSS Feed: https://growthstackguide.com/feed.xml
+Editorial Policy: https://growthstackguide.com/editorial-policy/
+
+## Verification Labels Used Sitewide
+
+- `Tested Locally`: Installed and executed locally to confirm setup steps and limitations.
+- `Production Workflow`: Used inside a recurring live workflow.
+- `Reviewed Docs & Demo`: Verified from official repositories, help centers, API docs, and public demos; not claimed as full local stress-testing.
+- `Early Demo Analysis`: Early research preview or demonstration; availability may change.
+
+## Recent Flagship Guides (December 24, 2026)
+
+### 1. FreeLLMAPI Guide: 10.1B Free Tokens Claim & Honest Setup
+- URL: https://growthstackguide.com/blog/freellmapi-setup-guide-truth/
+- Category: open-source-github
+- Source Repo: https://github.com/tashfeenahmed/freellmapi (MIT License)
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-24)
+- Key Verified Facts:
+  - Self-hosted local LLM router (Node.js 20+, Express, Docker, SQLite encrypted with AES-256-GCM, React dashboard).
+  - Default bind: `127.0.0.1` on port `3001` (`HOST_BIND`, `PORT`, and required 64-char hex `ENCRYPTION_KEY`). Setting `HOST_BIND=0.0.0.0` triggers a one-time setup code printed in server logs.
+  - Strictly bring-your-own-key (BYOK) with zero built-in free credits. The "10.1B tokens/month" figure sums theoretical limits across 87 separate providers and 1,313 endpoints.
+  - Speaks OpenAI (`/v1/chat/completions`, `/v1/responses`) and Anthropic (`/v1/messages`) formats with per-`(platform, model, key)` cooldowns on HTTP 429 and 5xx errors.
+  - Connecting Claude Code (`npx freellmapi setup-claude --url http://localhost:3001 --dry-run`) routes to free alternative models rather than Anthropic Claude models.
+  - Built-in `/mcp` endpoint is disabled by default for security and enabled under Keys > Agent compatibility > Enable MCP or `PUT /api/settings/enable-mcp`.
+  - Best for learning and prototypes; skip for production SLAs or confidential code. Alternatives: OmniRoute (https://github.com/cheaper-inference/OmniRoute) and LiteLLM (https://docs.litellm.ai/).
+
+### 2. ChatGPT Photo Editing Codes: Real Setup Prompt (No Myths)
+- URL: https://growthstackguide.com/blog/chatgpt-photo-editing-slash-codes/
+- Category: ai-tools-launches
+- Official Reference: https://help.openai.com/ and https://platform.openai.com/docs/guides/image-generation
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-24)
+- Key Verified Facts:
+  - `/identitylock`, `/studioquality`, `/upscale`, and `/poseonly` are NOT built-in OpenAI commands. They function as reusable shorthand macros only after being defined inside Custom Instructions or Message #1 of a dedicated chat.
+  - Custom Instructions character caps: 1,500 characters on Free and Go tiers; 5,000 characters on Plus, Pro, Business, Enterprise, and Education tiers. The published macro dictionary stays under 1,000 characters so it fits every plan.
+  - Conversational image editing regenerates the frame rather than masking locked pixels, so minor facial drift can still occur; use masked editors (Photoshop Generative Fill, Photopea, GIMP, Krita) when exact pixel fidelity is required.
+  - OpenAI embeds C2PA Content Credentials and SynthID watermarks in generated/edited images (PNG, JPEG, WebP, GIF), verifiable at https://openai.com/verify/.
+
+### 3. Organize Google Drive With Claude Safely (Plan-First Guide)
+- URL: https://growthstackguide.com/blog/organize-google-drive-with-claude/
+- Category: ai-agents
+- Official References: https://support.claude.com/, https://developers.google.com/workspace/drive/api/guides/about-sdk, https://modelcontextprotocol.io/
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-24)
+- Key Verified Facts:
+  - Anthropic's built-in Google Drive connector can search, read, create, and list revisions, and prompts for user approval before write actions outside Auto mode. Moving, sharing, and trashing are limited to files that Claude created itself.
+  - Google's official remote Drive MCP server sits at `https://drivemcp.googleapis.com/mcp/v1` (Streamable HTTP + OAuth 2.0), enabled in Google Cloud via `gcloud services enable drivemcp.googleapis.com --project=PROJECT_ID`.
+  - OAuth scopes: `drive.readonly` (audit only), `drive.file` (per-file access for created/opened files), `drive` (full access, use cautiously and revoke later at https://myaccount.google.com/permissions).
+  - Shared Drives require `supportsAllDrives=true` on API calls and often restrict automated `parentId` moves even for Managers.
+  - Safe workflow: duplicate a 50 to 100 file backup inside My Drive, run Plan-Only Mode, route low-confidence scans and suspected duplicates to `00_To_Review`, never automate deletion, and use a dry-run Google Apps Script (`DRY_RUN = true`) if no write-scoped MCP server is configured.
+  - Google Drive Trash retains deleted files for 30 days.
+
+## Other Open-Source & AI Guides
+
+- https://growthstackguide.com/blog/free-ai-reels-google-antigravity-setup/ (Free $0 Reels setup with HyperFrames, FFmpeg, faster-whisper, edge-tts)
+- https://growthstackguide.com/blog/openmontage-review/ (AGPL-3.0 agentic video production pipeline vs. OpenMontage Studio)
+- https://growthstackguide.com/blog/claude-mem-github-persistent-memory-guide/ (Apache-2.0 local SQLite memory plugin for coding agents)
+- https://growthstackguide.com/blog/hyperframes-review/ (Apache-2.0 HTML/CSS/JS to MP4 video renderer)
+- https://growthstackguide.com/blog/browser-use-explained/ (MIT Python browser automation framework)
+- https://growthstackguide.com/blog/superpowers-claude-code/ (MIT Markdown skills workflow for Claude Code)
+- https://growthstackguide.com/blog/claude-code-github-action/ (MIT GitHub Action for PR reviews & bug fixes)

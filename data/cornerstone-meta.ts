@@ -732,7 +732,216 @@ export const freeAiReelsAntigravityMeta: BlogPostMeta = {
   ],
 };
 
+export const freeLlmApiMeta: BlogPostMeta = {
+  slug: 'freellmapi-setup-guide-truth',
+  title: 'FreeLLMAPI Guide: 10.1B Free Tokens Claim & Honest Setup',
+  description:
+    'What the FreeLLMAPI 10.1B free tokens headline really means: BYOK setup, ENCRYPTION_KEY, HOST_BIND, HTTP 429 failover, /mcp toggle, and OmniRoute vs. LiteLLM.',
+  date: '2026-12-24',
+  updatedAt: '2026-12-24',
+  verifiedDate: '2026-12-24',
+  author: 'Vivek',
+  category: 'open-source-github',
+  tags: [
+    'freellmapi',
+    'free-llm-api-router',
+    'open-source-llm-gateway',
+    'claude-code',
+    'omniroute',
+    'litellm',
+    'http-429-failover',
+    'mit-license',
+    'mcp-server',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Developers see viral claims of 10.1 billion free tokens without realizing FreeLLMAPI requires BYOK free-tier accounts and routes to alternative models instead of Claude.',
+  intentLevel: 'decision-making',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/freellmapi-setup-guide-truth.jpg',
+  readingTime: 10,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://github.com/tashfeenahmed/freellmapi',
+  githubUrl: 'https://github.com/tashfeenahmed/freellmapi',
+  license: 'MIT',
+  faqs: [
+    {
+      question: 'Is FreeLLMAPI really free?',
+      answer:
+        'FreeLLMAPI itself is free and MIT-licensed. It routes calls across official free API tiers you connect yourself, with zero built-in credits. Individual providers can change or revoke free limits at any time.',
+    },
+    {
+      question: 'Does FreeLLMAPI give you free Claude Code or Anthropic tokens?',
+      answer:
+        'No. FreeLLMAPI exposes an Anthropic-compatible /v1/messages endpoint so Claude Code can connect, yet replies come from free alternative models (such as Gemini, Llama, Qwen, or Mistral) instead of Anthropic Claude models.',
+    },
+    {
+      question: 'Do I need to configure all 87 providers?',
+      answer:
+        'No. Start with 2 or 3 free providers you already trust. The 10.1B monthly token figure is only the theoretical ceiling if someone registered accounts across every provider in the catalog.',
+    },
+    {
+      question: 'How does FreeLLMAPI keep my API keys safe?',
+      answer:
+        'Saved upstream keys are encrypted inside local SQLite using AES-256-GCM and your required ENCRYPTION_KEY env var, then decrypted in memory only during active requests. Connected clients use a single unified bearer token.',
+    },
+    {
+      question: 'Should I leave HOST_BIND on 127.0.0.1?',
+      answer:
+        'Yes for personal use on one computer. Changing HOST_BIND to 0.0.0.0 exposes the server to your local network; FreeLLMAPI then enforces a one-time setup code printed in the server logs to block unauthorized account creation.',
+    },
+    {
+      question: 'Can I use FreeLLMAPI in production?',
+      answer:
+        'No. Free-tier rate limits, shifting model quality, privacy policies, and lack of SLAs make it unsuitable for customer-facing production workloads. Consider LiteLLM with paid provider tiers for production apps.',
+    },
+  ],
+};
+
+export const chatgptPhotoCodesMeta: BlogPostMeta = {
+  slug: 'chatgpt-photo-editing-slash-codes',
+  title: 'ChatGPT Photo Editing Codes: Real Setup Prompt (No Myths)',
+  description:
+    'Slash codes like /identitylock and /upscale are not built-in ChatGPT commands. Copy the Custom Instructions dictionary (under 1,000 chars), C2PA notes, and fixes.',
+  date: '2026-12-24',
+  updatedAt: '2026-12-24',
+  verifiedDate: '2026-12-24',
+  author: 'Vivek',
+  category: 'ai-tools-launches',
+  tags: [
+    'chatgpt-photo-editing',
+    'identitylock',
+    'studioquality',
+    'upscale',
+    'custom-instructions',
+    'keep-face-consistent',
+    'ai-portrait-prompts',
+    'c2pa-metadata',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Users type viral slash codes raw into ChatGPT and get distorted faces or airbrushed plastic skin because no macro rules are defined.',
+  intentLevel: 'implementation',
+  depthLevel: 4,
+  originalValueElements: ['workflow', 'checklist', 'practical-example', 'mistake-analysis'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/chatgpt-photo-editing-slash-codes.jpg',
+  readingTime: 8,
+  contentType: 'blog',
+  contentFormat: 'guide',
+  pricingStatus: 'Freemium',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://help.openai.com/',
+  faqs: [
+    {
+      question: 'Are /identitylock, /studioquality, and /upscale built-in ChatGPT commands?',
+      answer:
+        'No. OpenAI does not ship those slash codes natively. They work as shorthand shortcuts only after you define them inside Custom Instructions or paste the dictionary into your chat.',
+    },
+    {
+      question: 'Does the macro dictionary fit inside ChatGPT Free Custom Instructions?',
+      answer:
+        'Yes. Free and Go plans allow up to 1,500 characters in Custom Instructions (Plus, Pro, Business, Enterprise, and Education allow 5,000). The dictionary in this guide is under 1,000 characters.',
+    },
+    {
+      question: 'Why does ChatGPT still alter my face slightly with /identitylock?',
+      answer:
+        'Conversational image editing regenerates the frame rather than masking locked pixels. A clear preserve rule reduces identity drift, yet pixel-identical consistency is never guaranteed.',
+    },
+    {
+      question: 'Should I save the rules in Custom Instructions or paste them per chat?',
+      answer:
+        'Use Custom Instructions if you edit photos often and keep the wording scoped to uploaded photos. Paste the prompt as Message #1 in a dedicated chat if you only edit occasionally and want coding or writing threads untouched.',
+    },
+    {
+      question: 'Can /upscale replace dedicated upscaling software?',
+      answer:
+        'No. Inside ChatGPT it asks for sharper edges and finer texture during generation rather than deterministically enlarging resolution without altering facial details.',
+    },
+    {
+      question: 'Does ChatGPT embed C2PA metadata into edited photos?',
+      answer:
+        'Yes. OpenAI embeds C2PA Content Credentials (alongside SynthID watermarks) on generated and edited images in PNG, JPEG, WebP, and GIF formats. You can inspect provenance via openai.com/verify.',
+    },
+  ],
+};
+
+export const claudeGoogleDriveMeta: BlogPostMeta = {
+  slug: 'organize-google-drive-with-claude',
+  title: 'Organize Google Drive With Claude Safely (Plan-First Guide)',
+  description:
+    'Sort a messy Google Drive with Claude using Plan-Only Mode, sample migration table, OAuth scope limits, drivemcp.googleapis.com setup, and dry-run Apps Script.',
+  date: '2026-12-24',
+  updatedAt: '2026-12-24',
+  verifiedDate: '2026-12-24',
+  author: 'Vivek',
+  category: 'ai-agents',
+  tags: [
+    'organize-google-drive-claude',
+    'claude-google-drive-connector',
+    'google-drive-mcp',
+    'drivemcp',
+    'ai-file-organization',
+    'shared-drive-permissions',
+    'oauth-scopes',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Messy cloud folders take hours to sort, while blind AI cleanup risks breaking Shared Drive permissions or bumping into Anthropic native connector limits.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/organize-google-drive-with-claude.jpg',
+  readingTime: 9,
+  contentType: 'blog',
+  contentFormat: 'automation',
+  pricingStatus: 'Freemium',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://support.claude.com/',
+  faqs: [
+    {
+      question: 'Can Claude move and rename existing files in Google Drive automatically?',
+      answer:
+        'With Anthropic’s built-in Google Drive connector, Claude can only move, share, or trash files that it created itself. Pre-existing user uploads need manual sorting from Claude’s plan table, a dry-run Google Apps Script, or a write-scoped Google Drive MCP server tested on a backup copy.',
+    },
+    {
+      question: 'What is Google’s official remote Drive MCP URL?',
+      answer:
+        'Google hosts its official remote Drive MCP endpoint at https://drivemcp.googleapis.com/mcp/v1 using Streamable HTTP and OAuth 2.0. Workspace admins or developers enable it inside a Google Cloud project via gcloud services enable drivemcp.googleapis.com --project=PROJECT_ID.',
+    },
+    {
+      question: 'Why does moving files fail inside a Google Workspace Shared Drive?',
+      answer:
+        'Shared Drives require supportsAllDrives=true on API calls and enforce stricter organizational ownership and parentId permission rules. Even Manager roles often hit permission errors during automated moves.',
+    },
+    {
+      question: 'Should I let Claude delete duplicate files automatically?',
+      answer:
+        'No. Route suspected duplicates to 00_To_Review/Duplicates and inspect dates, byte sizes, and content summaries before deleting anything yourself.',
+    },
+    {
+      question: 'Can I recover files if a script puts them in Trash by mistake?',
+      answer:
+        'Yes for 30 days. Google Drive retains trashed files for 30 days before permanent deletion, and the Activity panel logs recent renames and moves. Even so, test inside a backup folder first.',
+    },
+    {
+      question: 'Can Claude read scanned PDFs like scan0042.pdf?',
+      answer:
+        'Only when the PDF contains selectable text or OCR has already run. Image-only scans should stay marked as Low confidence inside 00_To_Review instead of letting the model guess a name.',
+    },
+  ],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
+  claudeGoogleDriveMeta,
+  chatgptPhotoCodesMeta,
+  freeLlmApiMeta,
   freeAiReelsAntigravityMeta,
   claudeCodeGithubActionMeta,
   superpowersClaudeCodeMeta,
