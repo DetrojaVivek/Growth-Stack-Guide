@@ -48,7 +48,7 @@ export default function ToolVerdictBox({
     >
       {/* Header Row */}
       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-[var(--border-color)] pb-4">
-        <div className="space-y-2">
+        <div className="space-y-2 min-w-0">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[var(--purple-light)] text-[var(--purple-main)]">
               <Sparkles className="w-3 h-3" />
@@ -142,9 +142,9 @@ export default function ToolVerdictBox({
       </div>
 
       {/* Free / OSS Alternative & Global Availability */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 border-t border-[var(--border-color)] text-xs">
-        {freeAlternative ? (
-          <p className="text-slate-700 leading-relaxed">
+      <div className="flex flex-col gap-2.5 pt-3 border-t border-[var(--border-color)] text-xs min-w-0">
+        {freeAlternative && (
+          <p className="text-slate-700 leading-relaxed min-w-0 break-words">
             <strong className="text-[var(--text-dark)]">Free / Open-Source Alternative:</strong>{' '}
             {freeAlternative.url ? (
               <a
@@ -158,15 +158,13 @@ export default function ToolVerdictBox({
             ) : (
               <span className="font-bold text-[var(--text-dark)]">{freeAlternative.name}</span>
             )}
-            {freeAlternative.note ? ` — ${freeAlternative.note}` : ''}
+            {freeAlternative.note ? ` (${freeAlternative.note})` : ''}
           </p>
-        ) : (
-          <span />
         )}
-        <span className="inline-flex items-center gap-1 text-[11px] text-[var(--text-muted)] flex-shrink-0">
-          <Globe className="w-3.5 h-3.5" />
+        <p className="inline-flex items-start gap-1.5 text-[11px] text-[var(--text-muted)] leading-relaxed min-w-0">
+          <Globe className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
           <span>{availabilityNote}</span>
-        </span>
+        </p>
       </div>
     </section>
   );
