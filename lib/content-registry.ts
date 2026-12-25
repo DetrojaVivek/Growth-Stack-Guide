@@ -25,6 +25,8 @@ import {
   freeLlmApiMeta,
   chatgptPhotoCodesMeta,
   claudeGoogleDriveMeta,
+  motionSitesSkillMeta,
+  openTvReviewMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -50,6 +52,8 @@ const FreeAiReelsAntigravityArticle = dynamic(() => import('@/content/blog/free-
 const FreeLlmApiGuideArticle = dynamic(() => import('@/content/blog/freellmapi-setup-guide-truth'), { ssr: true });
 const ChatGptPhotoCodesArticle = dynamic(() => import('@/content/blog/chatgpt-photo-editing-slash-codes'), { ssr: true });
 const OrganizeGoogleDriveClaudeArticle = dynamic(() => import('@/content/blog/organize-google-drive-with-claude'), { ssr: true });
+const MotionSitesClaudeSkillReviewArticle = dynamic(() => import('@/content/blog/motionsites-claude-skill-review-setup'), { ssr: true });
+const OpenTvOpenDesignReviewArticle = dynamic(() => import('@/content/blog/opentv-opendesign-review-free-vs-paid'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -57,6 +61,8 @@ export interface RegisteredArticle {
 }
 
 export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
+  'opentv-opendesign-review-free-vs-paid': { Component: OpenTvOpenDesignReviewArticle, meta: openTvReviewMeta },
+  'motionsites-claude-skill-review-setup': { Component: MotionSitesClaudeSkillReviewArticle, meta: motionSitesSkillMeta },
   'organize-google-drive-with-claude': { Component: OrganizeGoogleDriveClaudeArticle, meta: claudeGoogleDriveMeta },
   'chatgpt-photo-editing-slash-codes': { Component: ChatGptPhotoCodesArticle, meta: chatgptPhotoCodesMeta },
   'freellmapi-setup-guide-truth': { Component: FreeLlmApiGuideArticle, meta: freeLlmApiMeta },

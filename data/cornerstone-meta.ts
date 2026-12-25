@@ -710,24 +710,34 @@ export const freeAiReelsAntigravityMeta: BlogPostMeta = {
   githubUrl: 'https://github.com/heygen-com/hyperframes',
   faqs: [
     {
+      question: 'Does this exact setup work on Windows, MacBook, and Linux?',
+      answer:
+        'Yes. Prompts, folder layout, saved style rules, and HyperFrames rendering commands stay identical across all three systems. Only the initial install commands and Python virtual environment activation syntax differ slightly.',
+    },
+    {
+      question: 'Can Google Antigravity run the whole video workflow automatically?',
+      answer:
+        'Almost all of it. Once tools are installed and your style rule is saved, one master prompt handles script drafting, voiceover, Whisper timestamps, HyperFrames layout, and lint checks. It is smartest to pause briefly to approve facts and watch the live preview before final export.',
+    },
+    {
       question: 'Is making Reels in Google Antigravity really $0?',
       answer:
-        'Yes for software fees. Google Antigravity offers a free individual tier with a weekly usage limit, and HyperFrames, FFmpeg, faster-whisper, and edge-tts are all free to install and use.',
+        'Yes for software fees. Antigravity offers a free individual tier with a weekly limit, and HyperFrames, FFmpeg, faster-whisper, and edge-tts are all free to install.',
     },
     {
-      question: 'What happens if I hit the weekly limit on Antigravity’s free plan?',
+      question: 'Do I need a dedicated GPU on my MacBook or Windows laptop?',
       answer:
-        'Autonomous agent actions pause until your weekly quota resets. Short 20 to 60 second videos, concise prompts, and reusing one saved style rule help stretch your allowance further.',
+        'No. For 20 to 60 second Reels, both faster-whisper and HyperFrames run comfortably on standard CPUs.',
     },
     {
-      question: 'Do I need a powerful GPU for Whisper and HyperFrames?',
+      question: 'Can I skip Edge TTS and use my own voice?',
       answer:
-        'No. Both HyperFrames rendering and faster-whisper transcription run on a normal CPU for short vertical clips. A GPU only speeds up longer batch transcription jobs.',
+        'Yes. Drop any .wav or .mp3 recording into voiceovers/ and run the shorter voiceover prompt above. You can also install piper-tts for offline narration.',
     },
     {
-      question: 'Can I use my own recorded voice instead of Edge TTS?',
+      question: 'What if I hit the weekly limit on the free Antigravity plan?',
       answer:
-        'Yes. Drop a .wav or .mp3 recording into voiceovers/ and run the voiceover prompt. Using your own voice also avoids relying on an external TTS service.',
+        'Autonomous agent actions pause until the weekly reset. Keeping edits batched into one prompt and checking the browser preview before rendering saves the most quota.',
     },
   ],
 };
@@ -938,7 +948,149 @@ export const claudeGoogleDriveMeta: BlogPostMeta = {
   ],
 };
 
+export const motionSitesSkillMeta: BlogPostMeta = {
+  slug: 'motionsites-claude-skill-review-setup',
+  title: 'MotionSites Claude Skill: 31 Free Designs & Setup (2026)',
+  description:
+    'Honest review of the free MotionSites Claude skill (v3.0.0): 31 headline designs, Playwright QA, Claude Code and Cursor setup, split license, and costs.',
+  date: '2026-12-25',
+  updatedAt: '2026-12-25',
+  verifiedDate: '2026-12-25',
+  author: 'Vivek',
+  category: 'ai-coding',
+  tags: [
+    'motionsites-claude-skill',
+    'motionsites-web-builder',
+    'claude-code-skills',
+    'ai-website-builder',
+    'playwright-screenshot-qa',
+    'cinematic-scroll-websites',
+    'walk-in-websites',
+    'cursor-lovable-bolt-v0',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Viral posts blur the free MotionSites GitHub skill (31 headline designs) with the paid Unlimited catalog (1,000+ prompts), leaving buyers unsure what works free and how to install it safely.',
+  intentLevel: 'decision-making',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/motionsites-claude-skill-review-setup.jpg',
+  readingTime: 11,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Freemium',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://motionsites.ai/',
+  githubUrl: 'https://github.com/Motionsites-AI/claude-skill',
+  license: 'MIT + © MotionSites',
+  faqs: [
+    {
+      question: 'Is the MotionSites Claude skill really free?',
+      answer:
+        'Yes. Installing Motionsites-AI/claude-skill (v3.0.0) from GitHub costs $0 and includes 3 skills, 31 designs in its headline (32 across sections), 76 background videos, and 55+ recipes. MotionSites Unlimited (1,000+ prompts and MCP) is paid separately, and your Claude or coding-agent plan bills separately.',
+    },
+    {
+      question: 'Why do social media videos claim MotionSites has 700 free designs?',
+      answer:
+        'Many short videos confuse the free GitHub skill pack with MotionSites Unlimited, which is the separate paid library. As of December 25, 2026, the free GitHub repo headline lists 31 designs, not 700.',
+    },
+    {
+      question: 'Can I use MotionSites designs for paying client websites?',
+      answer:
+        'Yes. You can use Web Builder example prompts and media inside websites built for clients with the skill, while Cinematic Scroll and Walk-In prompts are MIT licensed. You may not resell or redistribute Web Builder examples or media as a standalone pack.',
+    },
+    {
+      question: 'Do I need Playwright to use MotionSites?',
+      answer:
+        'Not strictly, though the README recommends installing Playwright (pip install playwright && python -m playwright install chromium) so Claude can screenshot the rendered page and catch visible layout bugs.',
+    },
+    {
+      question: 'Does MotionSites work with Lovable, Bolt, v0, Cursor, or Kimi?',
+      answer:
+        'Yes. Coding agents like Cursor and Codex can clone the repo and follow SKILL.md directly. Prompt mode formats structured prompts for Lovable, Bolt, v0, Manus, Google AI Studio, and Kimi.',
+    },
+    {
+      question: 'Can I get a refund on MotionSites Unlimited?',
+      answer:
+        'Generally no. Under motionsites.ai/refund-policy, digital prompt packs, lifetime plans, and active subscription periods are non-refundable once accessed. Exceptions cover duplicate billing, post-cancellation charges, or unresolved technical access issues reported within 14 days.',
+    },
+  ],
+};
+
+export const openTvReviewMeta: BlogPostMeta = {
+  slug: 'opentv-opendesign-review-free-vs-paid',
+  title: 'OpenTV by OpenDesign: Free Studio, Paid Models & Setup (2026)',
+  description:
+    'Honest beginner guide to OpenTV (Apache-2.0): 4 built-in templates vs. 210+ headline, real BYOK and OpenDesign Go costs, GPU specs, and step-by-step setup.',
+  date: '2026-12-25',
+  updatedAt: '2026-12-25',
+  verifiedDate: '2026-12-25',
+  author: 'Vivek',
+  category: 'ai-automation-future',
+  tags: [
+    'opentv-opendesign',
+    'nexu-io-opentv',
+    'open-source-ai-video',
+    'higgsfield-alternative',
+    'byok-ai-video',
+    'local-first-video-studio',
+    'claude-code-mcp',
+    'apache-2.0',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Launch posts pitch OpenTV as free unlimited AI video with 210+ templates, hiding paid model costs, hardware requirements, and the 4 built-in templates shipped today.',
+  intentLevel: 'decision-making',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/opentv-opendesign-review-free-vs-paid.jpg',
+  readingTime: 11,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Freemium',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://open-design.ai/',
+  githubUrl: 'https://github.com/nexu-io/opentv',
+  license: 'Apache-2.0',
+  faqs: [
+    {
+      question: 'Is OpenTV really free to use?',
+      answer:
+        'The OpenTV desktop app, infinite canvas, and local FFmpeg exporter are free under Apache-2.0. Generating new AI images, video clips, and voiceovers costs money via your own API keys (BYOK) or paid OpenDesign Go plans.',
+    },
+    {
+      question: 'Why does OpenTV say 210+ templates when the table says 4?',
+      answer:
+        'The README headline markets 210+ workflows, while its own Shipped Today vs. Roadmap table lists 4 built-in templates plus Save Any Canvas and .opentv.zip as shipped today, with Top 100 templates still on the roadmap.',
+    },
+    {
+      question: 'Can I run OpenTV completely offline for $0/sec?',
+      answer:
+        'Not out of the box yet. One-click local MiniMax H3 video generation is listed on the roadmap. You can connect custom local ComfyUI image workflows today if your PC has 12 to 24 GB+ VRAM (or 32 GB+ unified memory on Apple Silicon).',
+    },
+    {
+      question: 'Which operating systems does OpenTV support?',
+      answer:
+        'Release v0.1.13 provides ready-to-install desktop apps for macOS (Apple Silicon and Intel) and Windows x64. Linux users need to clone the repository and build from source using Node.js 22.19+ and FFmpeg.',
+    },
+    {
+      question: 'Do I need to know coding to try OpenTV?',
+      answer:
+        'No for the desktop app and Manual shots. You only need terminal commands if you run on Linux or want to connect local coding agents like Claude Code, Codex, or Cursor over MCP.',
+    },
+    {
+      question: 'Is OpenTV better than Higgsfield or Runway?',
+      answer:
+        'Cloud platforms are faster and simpler for non-technical beginners. OpenTV appeals more to creators and teams who want local file ownership, shot-by-shot edits, agent automation via 50 MCP tools, and direct BYOK API pricing.',
+    },
+  ],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
+  openTvReviewMeta,
+  motionSitesSkillMeta,
   claudeGoogleDriveMeta,
   chatgptPhotoCodesMeta,
   freeLlmApiMeta,

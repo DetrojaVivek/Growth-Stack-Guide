@@ -15,7 +15,30 @@ Editorial Policy: https://growthstackguide.com/editorial-policy/
 - `Reviewed Docs & Demo`: Verified from official repositories, help centers, API docs, and public demos; not claimed as full local stress-testing.
 - `Early Demo Analysis`: Early research preview or demonstration; availability may change.
 
-## Recent Flagship Guides (December 24, 2026)
+## Recent Flagship Guides (December 24-25, 2026)
+
+### -1. OpenTV by OpenDesign: Free Studio, Paid Models & Setup (2026)
+- URL: https://growthstackguide.com/blog/opentv-opendesign-review-free-vs-paid/
+- Category: ai-automation-future
+- Source Repo: https://github.com/nexu-io/opentv (Apache-2.0; release v0.1.13 published Dec 24, 2026; 2,534 stars / 498 forks on Dec 25, 2026)
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-25)
+- Key Verified Facts:
+  - Free Apache-2.0 desktop studio (macOS arm64/x64, Windows x64; Linux builds from source with Node.js >= 22.19.0 & FFmpeg).
+  - Shipped Today vs. Roadmap table confirms 4 built-in templates + Save Any Canvas + .opentv.zip today (vs. 210+ headline and Top 100 roadmap). One-click local MiniMax H3 $0/sec GPU video is on the roadmap; v0.1.13 supports Manual shots, ImagineArt BYOK, and custom local ComfyUI image workflows.
+  - Project files stay local (~/OpenTVProjects). Connects 22 local coding agents via 50 headless MCP tools (~/.opentv/run-mcp.mjs or http://127.0.0.1:41730/mcp) with 1,200s tool timeouts.
+  - AI model rendering costs extra via BYOK (vendor-listed sample drafts: MiniMax H3 Dev $0.015/s, HappyWan $0.045/s, MAGI-2 $0.080/s, Nano Banana 3 $0.017/img) or OpenDesign Go hosted plans (Go $10/mo or $7/mo yearly text-only; Go Plus $20/mo unlocks image/video; Go Pro $100/mo; Go Max $200/mo).
+
+### 0. MotionSites Claude Skill: 31 Free Designs & Setup (2026)
+- URL: https://growthstackguide.com/blog/motionsites-claude-skill-review-setup/
+- Category: ai-coding
+- Source Repo: https://github.com/Motionsites-AI/claude-skill (release v3.0.0, Dec 25, 2026; 4,084 stars / 437 forks)
+- License: Split (MIT for core skills, Cinematic Scroll, and Walk-In prompts; Copyright MotionSites for Web Builder examples/media, usable inside client sites built with the skill, not resalable as a standalone pack)
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-25)
+- Key Verified Facts:
+  - 3 free skills: Cinematic Scroll Websites (10 designs), Walk-In Websites (6 open-source sites), Web Builder (16 designs, 76 free background videos, 55+ recipes, Prompt mode for Lovable/Bolt/v0/Cursor/Manus/AI Studio/Kimi). README headline lists 31 designs (10 + 6 + 16 = 32 individually).
+  - Visual QA step recommends Playwright (`pip install playwright && python -m playwright install chromium`) so Claude inspects rendered screenshots and patches flaws.
+  - Paid MotionSites Unlimited (1,000+ prompts and MCP) is separate from the free GitHub skill and separate from your Claude/Cursor/Bolt plan. Public HTML of motionsites.ai/unlimited shows $399 Lifetime (seasonal promos vary); check live page before buying.
+  - Refund policy (https://motionsites.ai/refund-policy): digital purchases are generally non-refundable once accessed except billing errors, post-cancellation charges, or unresolved access blocks reported within 14 days.
 
 ### 1. FreeLLMAPI Guide: 10.1B Free Tokens Claim & Honest Setup
 - URL: https://growthstackguide.com/blog/freellmapi-setup-guide-truth/

@@ -97,7 +97,7 @@ export default function FreeAiReelsGoogleAntigravityArticle() {
           Setting up a small local video folder inside Google Antigravity flips that routine. You set up four free tools once, write down your formatting preferences in a single rule file, and then let the agent handle transcription, scene layout, timing, and checks from a prompt. You still watch the browser preview before exporting, which keeps mistakes from sneaking into finished posts.
         </p>
         <p className="text-sm sm:text-base text-[var(--text-muted)]">
-          This guide uses documentation checked on December 23, 2026. Below you will find what works the same on Windows, MacBook, and Linux, what differs during install, the exact copy-paste prompts that automate almost the whole pipeline, and the honest limits to plan around.
+          Every setup step and free-tier limit below reflects official documentation as of December 23, 2026. You will see what stays identical on Windows, MacBook, and Linux, what changes during install, the copy-paste prompts that automate most of the pipeline, and the honest limits to plan around.
         </p>
       </section>
 
@@ -152,7 +152,7 @@ export default function FreeAiReelsGoogleAntigravityArticle() {
       {/* 1. Tools Overview */}
       <section id="tools-overview" className="space-y-4">
         <h2 className="font-heading font-extrabold text-xl sm:text-2xl text-[var(--text-dark)]">
-          1. What the four free tools actually do
+          1. What the four free tools do
         </h2>
         <p className="text-sm sm:text-base text-[var(--text-muted)]">
           Think of this setup as four small specialists inside one folder. Each piece is free, and each one is easy to swap out later if your needs change.
@@ -463,7 +463,7 @@ export default function FreeAiReelsGoogleAntigravityArticle() {
           ]}
         />
         <p className="text-sm sm:text-base text-[var(--text-muted)]">
-          One small reminder that saves real headaches: automation handles repetitive assembly, not taste or fact-checking. Always give the finished MP4 one full watch with sound on before posting. If you later want a heavier system for multi-scene documentaries or stock-footage pipelines, read our{' '}
+          Automation speeds up repetitive assembly, though taste and fact-checking still need your eyes. Always watch the finished MP4 once with sound on before posting. If you later want a heavier system for multi-scene documentaries or stock-footage pipelines, read our{' '}
           <Link href="/blog/openmontage-review/" className="text-[var(--purple-main)] font-semibold hover:underline">
             OpenMontage review
           </Link>
@@ -495,6 +495,7 @@ export default function FreeAiReelsGoogleAntigravityArticle() {
       <section id="faq" className="space-y-4">
         <FAQ
           title="Frequently asked questions"
+          includeSchema={false}
           items={[
             {
               question: 'Does this exact setup work on Windows, MacBook, and Linux?',
