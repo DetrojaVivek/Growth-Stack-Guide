@@ -20,6 +20,8 @@ Affiliate Disclosure: https://growthstackguide.com/affiliate-disclosure/
 
 ## Featured Open-Source & AI Guides
 
+- [NVIDIA NOCA Explained: 5 Locks for Safe AI Agents (v0.0.2)](https://growthstackguide.com/blog/nvidia-noca-explained-5-locks-agent-safety/): Apache 2.0 computer-use agent toolkit (unrelated to noca.ai), 5 outer controls, ports 8000/8001/8002, USD VM costs, alternatives, setup, and safety checklist.
+- [Kling 4.5 Preview in CapCut: 45s AI Anime Guide & Template](https://growthstackguide.com/blog/kling-4-5-preview-capcut-ai-anime-guide/): Copy-paste 3-Shot Prompt Template, Kai example, 480p draft QA checklist, USD pricing, US copyright and AI disclosure rules, and alternatives.
 - [OpenTV by OpenDesign: Free Studio, Paid Models & Setup (2026)](https://growthstackguide.com/blog/opentv-opendesign-review-free-vs-paid/): Apache-2.0 local-first AI video studio, 4 built-in templates vs. 210+ headline, BYOK & OpenDesign Go pricing, GPU specs, and MCP setup.
 - [MotionSites Claude Skill: 31 Free Designs & Setup (2026)](https://growthstackguide.com/blog/motionsites-claude-skill-review-setup/): Free v3.0.0 GitHub pack vs. paid Unlimited library, Playwright screenshot QA, install steps, split license, and refund policy.
 - [Organize Google Drive With Claude Safely (Plan-First Guide)](https://growthstackguide.com/blog/organize-google-drive-with-claude/): Native connector limits vs. remote Drive MCP, plan-only prompts, 7-folder taxonomy, and dry-run Apps Script prompt.

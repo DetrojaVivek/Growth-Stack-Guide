@@ -1088,7 +1088,174 @@ export const openTvReviewMeta: BlogPostMeta = {
   ],
 };
 
+export const kling45CapCutAnimeMeta: BlogPostMeta = {
+  slug: 'kling-4-5-preview-capcut-ai-anime-guide',
+  title: 'Kling 4.5 Preview in CapCut: 45s AI Anime Guide & Template',
+  description:
+    'Make a 45-second AI anime scene in CapCut with Kling 4.5 Preview: 3-shot template, Kai example, 480p QA checklist, USD pricing, and US copyright rules.',
+  date: '2026-12-26',
+  updatedAt: '2026-12-26',
+  verifiedDate: '2026-12-26',
+  author: 'Vivek',
+  category: 'ai-tools-launches',
+  tags: [
+    'kling-4-5-preview',
+    'capcut-kling-4-5',
+    'ai-anime-video',
+    '45-second-ai-video',
+    '3-shot-prompt-template',
+    '480p-draft-workflow',
+    'ai-video-continuity',
+    'us-ai-copyright',
+    'capcut-pro-pricing',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Stitching 5-second AI clips causes face drift, mismatched lighting, and cut-off audio while burning paid CapCut credits on blind 1080p retries.',
+  intentLevel: 'implementation',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 98,
+  featuredImage: '/images/guides/kling-4-5-preview-capcut-ai-anime-guide.jpg',
+  readingTime: 12,
+  contentType: 'blog',
+  contentFormat: 'guide',
+  pricingStatus: 'Paid',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://www.capcut.com/tools/kling-4-5-preview',
+  faqs: [
+    {
+      question: 'Is Kling 4.5 Preview free in CapCut?',
+      answer:
+        'No. CapCut lists Kling 4.5 Preview under paid credit plans (Pro at $19.99/mo and Ultra at $79/mo in USD). Check your own account panel for any limited trial credits and live generation costs.',
+    },
+    {
+      question: 'Can you really make a 45-second anime scene in one pass?',
+      answer:
+        'Yes. Both CapCut and Kling AI support single-pass video generation from 3 to 45 seconds in 1-second steps. Testing shorter 18 to 25 second drafts first saves credits while you dial in the prompt.',
+    },
+    {
+      question: 'What is the best aspect ratio for Instagram Reels, Shorts, and TikTok?',
+      answer:
+        'Select 9:16 directly inside Kling 4.5 Preview for full-screen vertical posts, or 16:9 if you plan to place the clip inside a horizontal YouTube video.',
+    },
+    {
+      question: 'Do you have to use all 16,000 prompt tokens?',
+      answer:
+        'No. 16,000 is the maximum limit. A focused 3-shot prompt around 300 to 800 tokens gives plenty of direction without conflicting instructions.',
+    },
+    {
+      question: 'Does Kling 4.5 Preview generate dialogue in English and Hindi?',
+      answer:
+        'Yes. Kling AI lists both English and Hindi among supported dialogue languages, alongside Japanese, Korean, Spanish, French, German, Portuguese, Chinese, and more.',
+    },
+    {
+      question: 'What is Precision Mode in Kling 4.5 Preview?',
+      answer:
+        'On Kling AI Open Platform API workflows, Precision Mode tells the model to follow scripted shot order more strictly. In CapCut, writing timed Shot 1, Shot 2, and Shot 3 blocks gives you most of that structure.',
+    },
+    {
+      question: 'Can you copyright an AI anime video made in CapCut in the US?',
+      answer:
+        'Not the raw AI-generated footage alone. Under U.S. Copyright Office guidance, text prompts do not grant authorship rights, though original human scripts, voiceovers, editing, and sound mixing you add can be protected.',
+    },
+    {
+      question: 'Should you label AI anime Reels and Shorts as AI-generated?',
+      answer:
+        'Follow Instagram and YouTube disclosure policies. Photorealistic AI video or realistic synthetic voice requires labeling, and openly marking stylized AI animation protects account trust over time.',
+    },
+  ],
+};
+
+export const nvidiaNocaMeta: BlogPostMeta = {
+  slug: 'nvidia-noca-explained-5-locks-agent-safety',
+  title: 'NVIDIA NOCA Explained: 5 Locks for Safe AI Agents (v0.0.2)',
+  description:
+    'Learn how NVIDIA NOCA v0.0.2 (Apache 2.0) protects AI computer agents with 5 outer controls, USD VM costs, alternatives, setup, and a safety checklist.',
+  date: '2026-12-26',
+  updatedAt: '2026-12-26',
+  verifiedDate: '2026-12-26',
+  author: 'Vivek',
+  category: 'ai-agents',
+  tags: [
+    'nvidia-noca',
+    'nvidia-noca-review',
+    'computer-use-agents',
+    'ai-agent-security',
+    'nvidia-openshell',
+    'prompt-injection-defense',
+    'isolated-vm-agents',
+    'noca-vs-claude-computer-use',
+    'apache-2.0',
+  ],
+  targetAudience: 'global',
+  problemSolved:
+    'Computer-use AI agents relying only on polite system prompts risk stolen credentials, stale clicks, duplicate submissions, and hallucinated "Done!" reports.',
+  intentLevel: 'decision-making',
+  depthLevel: 5,
+  originalValueElements: ['comparison-matrix', 'workflow', 'checklist', 'practical-example'],
+  qualityScore: 99,
+  featuredImage: '/images/guides/nvidia-noca-explained-5-locks-agent-safety.jpg',
+  readingTime: 13,
+  contentType: 'blog',
+  contentFormat: 'github-repo',
+  pricingStatus: 'Open Source',
+  handsOnStatus: 'Reviewed Docs & Demo',
+  officialUrl: 'https://docs.nvidia.com/noca/docs/overview',
+  githubUrl: 'https://github.com/NVIDIA/NOCA',
+  license: 'Apache-2.0',
+  faqs: [
+    {
+      question: 'Is NVIDIA NOCA a replacement for my everyday assistant?',
+      answer:
+        'No. NVIDIA presents NOCA as an experimental research toolkit for studying safer computer use on isolated target machines, not a one-click consumer assistant.',
+    },
+    {
+      question: 'Is NVIDIA NOCA completely free?',
+      answer:
+        'The NVIDIA-authored code and CLI are Apache 2.0 ($0). Running tasks still requires your own model API endpoint plus an isolated target VM (local hardware or a paid cloud VM such as $24 to $48 USD/month capped), and dependencies keep their own licenses.',
+    },
+    {
+      question: 'Is NVIDIA NOCA the same as noca.ai?',
+      answer:
+        'No. NVIDIA NOCA (github.com/NVIDIA/NOCA) is an open-source computer-use agent research toolkit from NVIDIA Labs. noca.ai is an unrelated commercial no-code automation platform.',
+    },
+    {
+      question: 'Can I run NVIDIA NOCA on Windows or macOS?',
+      answer:
+        'Yes. Windows users run Ubuntu inside WSL2 (with systemd and Linux Docker configured) as the operator host, and Apple Silicon Mac users can run an operator host from a logged-in launchd session, both linked to a separate isolated target VM.',
+    },
+    {
+      question: 'What happens if an agent inside NOCA hits a prompt injection on a website?',
+      answer:
+        'Separation of authority keeps host API keys, tool tokens, and SSH logins outside the sandbox, and egress rules limit outbound destinations. Inside the target session, the agent still inherits that target account\'s permissions, so keep personal accounts off the VM.',
+    },
+    {
+      question: 'Does NOCA include its own AI model weights?',
+      answer:
+        'No. You connect your own OpenAI-compatible model endpoint. Release v0.0.2 adds compatibility presets for selected Qwen, DeepSeek, Kimi, GLM, Gemma, Nemotron, and Inkling models alongside frontier models.',
+    },
+    {
+      question: 'How is NVIDIA NOCA different from browser-use?',
+      answer:
+        'browser-use focuses on automating web browsers through Playwright. NOCA embeds browser-use inside its port 8001 Browser controller, then wraps desktop (port 8000) and terminal (port 8002) access inside OpenShell sandboxing and five outer-loop checks.',
+    },
+    {
+      question: 'Are the five controls useful if I never install NOCA?',
+      answer:
+        'Yes. Even if you use a completely different framework, the five locks give you a quick checklist to spot missing guardrails before trusting any agent with real tools.',
+    },
+    {
+      question: 'How fast can I clean up a broken test run?',
+      answer:
+        'Run noca sandbox destroy <sandbox-name> and revert your disposable target VM back to a clean snapshot.',
+    },
+  ],
+};
+
 export const CORNERSTONE_ARTICLES_META: BlogPostMeta[] = [
+  nvidiaNocaMeta,
+  kling45CapCutAnimeMeta,
   openTvReviewMeta,
   motionSitesSkillMeta,
   claudeGoogleDriveMeta,

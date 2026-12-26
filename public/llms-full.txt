@@ -15,7 +15,30 @@ Editorial Policy: https://growthstackguide.com/editorial-policy/
 - `Reviewed Docs & Demo`: Verified from official repositories, help centers, API docs, and public demos; not claimed as full local stress-testing.
 - `Early Demo Analysis`: Early research preview or demonstration; availability may change.
 
-## Recent Flagship Guides (December 24-25, 2026)
+## Recent Flagship Guides (December 24-26, 2026)
+
+### -3. NVIDIA NOCA Explained: 5 Locks for Safe AI Agents (v0.0.2)
+- URL: https://growthstackguide.com/blog/nvidia-noca-explained-5-locks-agent-safety/
+- Category: ai-agents
+- Source Repo: https://github.com/NVIDIA/NOCA (Apache-2.0; v0.0.2 released Dec 23, 2026; 13,186 stars / 1,154 forks / 121 open issues on Dec 26, 2026)
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-26)
+- Entity Note: NVIDIA NOCA is unrelated to the commercial no-code platform noca.ai.
+- Key Verified Facts:
+  - Experimental research toolkit using NVIDIA OpenShell sandboxing and three-domain isolation (sandbox, host credential services, and 3 HTTPS target controllers: Computer 8000, Browser 8001 via browser-use/CDP, Terminal 8002 on a disposable VM).
+  - Five deterministic controls outside the model: separation of authority, observation-bound actions, reconciliation instead of replay, exact-call approvals, and evidence-gated completion (native runtime vs. Lite mode caveat documented).
+  - NVIDIA-reported Claude Opus 5.5 benchmarks: OSWorld 1.0 88.1% (90.8% mean partial), OSWorld 2.1 44.4% (83.0% mean partial), WebArena-Verified 76.4%.
+  - Free Apache 2.0 code ($0); bring your own OpenAI-compatible API key plus local or cloud VM compute (reference DigitalOcean Basic Droplet caps: $24.00/mo 4 GiB / 2 vCPU or $48.00/mo 8 GiB / 4 vCPU).
+  - Compares NOCA vs. Claude Computer Use/Code, OpenAI CUA, and browser-use; includes plain-English glossary, Linux/Apple Silicon/WSL2 setup steps, and 5-Lock Safety Audit Checklist.
+
+### -2. Kling 4.5 Preview in CapCut: 45s AI Anime Guide & Template
+- URL: https://growthstackguide.com/blog/kling-4-5-preview-capcut-ai-anime-guide/
+- Category: ai-tools-launches
+- Official References: https://www.capcut.com/tools/kling-4-5-preview, https://kling.ai/dev/model-release/kling-4-5-preview, https://www.copyright.gov/ai/
+- Verification Status: Reviewed Docs & Demo (verified 2026-12-26)
+- Key Verified Facts:
+  - Kling 4.5 Preview launched December 14, 2026 and integrates into CapCut under paid credit tiers (Pro $19.99/mo, 1,200 AI credits; Ultra $79/mo, 8,645 AI credits in USD).
+  - Supports 3 to 45 seconds in 1-second increments, up to 16,000 prompt tokens, 480p draft-to-1080p workflow (14-day draft_id on Kling AI Open Platform API), 9:16 and 16:9 ratios, native dialogue/music/SFX, and English + Hindi dialogue support.
+  - Covers copy-paste 3-Shot Prompt Template, original character "Kai" worked example (24s), US product/Shorts twists, 7-step CapCut workflow, 10-point 480p Draft QA Checklist, U.S. Copyright Office human authorship rules, Instagram/YouTube AI disclosures, and CapCut vs. Kling API vs. OpenTV vs. HyperFrames comparison.
 
 ### -1. OpenTV by OpenDesign: Free Studio, Paid Models & Setup (2026)
 - URL: https://growthstackguide.com/blog/opentv-opendesign-review-free-vs-paid/

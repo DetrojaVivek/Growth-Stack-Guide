@@ -27,6 +27,8 @@ import {
   claudeGoogleDriveMeta,
   motionSitesSkillMeta,
   openTvReviewMeta,
+  kling45CapCutAnimeMeta,
+  nvidiaNocaMeta,
 } from '@/data/cornerstone-meta';
 
 // Code-split dynamic imports: each article's heavy JSX is isolated and only loaded on its specific page
@@ -54,6 +56,8 @@ const ChatGptPhotoCodesArticle = dynamic(() => import('@/content/blog/chatgpt-ph
 const OrganizeGoogleDriveClaudeArticle = dynamic(() => import('@/content/blog/organize-google-drive-with-claude'), { ssr: true });
 const MotionSitesClaudeSkillReviewArticle = dynamic(() => import('@/content/blog/motionsites-claude-skill-review-setup'), { ssr: true });
 const OpenTvOpenDesignReviewArticle = dynamic(() => import('@/content/blog/opentv-opendesign-review-free-vs-paid'), { ssr: true });
+const Kling45PreviewCapCutAnimeGuide = dynamic(() => import('@/content/blog/kling-4-5-preview-capcut-ai-anime-guide'), { ssr: true });
+const NvidiaNocaExplainedArticle = dynamic(() => import('@/content/blog/nvidia-noca-explained-5-locks-agent-safety'), { ssr: true });
 
 export interface RegisteredArticle {
   Component: React.ComponentType;
@@ -61,6 +65,8 @@ export interface RegisteredArticle {
 }
 
 export const BLOG_REGISTRY: Record<string, RegisteredArticle> = {
+  'nvidia-noca-explained-5-locks-agent-safety': { Component: NvidiaNocaExplainedArticle, meta: nvidiaNocaMeta },
+  'kling-4-5-preview-capcut-ai-anime-guide': { Component: Kling45PreviewCapCutAnimeGuide, meta: kling45CapCutAnimeMeta },
   'opentv-opendesign-review-free-vs-paid': { Component: OpenTvOpenDesignReviewArticle, meta: openTvReviewMeta },
   'motionsites-claude-skill-review-setup': { Component: MotionSitesClaudeSkillReviewArticle, meta: motionSitesSkillMeta },
   'organize-google-drive-with-claude': { Component: OrganizeGoogleDriveClaudeArticle, meta: claudeGoogleDriveMeta },
